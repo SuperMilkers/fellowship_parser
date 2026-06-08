@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fellowship-log-parser"
+version = "0.1.0"
+description = "Fellowship log parser and reverse-engineering toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+fellowship-log-parser = "fellowship_parser.__main__:main"
+fellowship-parser = "fellowship_parser.__main__:main"

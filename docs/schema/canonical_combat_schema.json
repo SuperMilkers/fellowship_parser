@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Canonical Combat Schema (concise)",
+    "source": "docs/combat_schema.min.json (original preserved)",
+    "confidence_levels": ["confirmed","strong_hypothesis","weak_hypothesis","unknown"]
+  },
+  "shared_definitions": {
+    "combat_packet_28": {
+      "description": "Canonical shared 28-field combat structure used by most combat event families.",
+      "authoritative_schema": "combat_field_map.json",
+      "role": "Shared combat packet abstraction",
+      "key_concepts": [
+        "lineage tracking",
+        "modifier snapshots",
+        "source/target positional state",
+        "effect attribution",
+        "resource state snapshots"
+      ],
+      "confidence": "confirmed"
+    },
+    "modifier_snapshot": {
+      "description":"Reusable (modifier_type, current_value, max_value) tuple",
+      "structure":"[(type:int, current:float|int, max:float|int), ...]",
+      "modifier_type_enum":"ResourceTypes",
+      "confidence":"confirmed",
+      "notes_ref":"../research/modifier_types.md"
+    },
+    "position_triplet": {
+      "description":"(x, y, facing) position tuple",
+      "fields":["x","y","facing"],
+      "confidence":"confirmed",
+      "notes_ref":"../research/coordinates.md"
+    },
+    "lineage_identifier":{
+      "description":"Local/root lineage ids used to correlate related packets",
+      "confidence":"strong_hypothesis",
+      "notes_ref":"../research/lineage_tracking.md"
+    },
+    "schema_philosophy": {
+      "description": "Conceptual schema layer describing shared packet structures and research abstractions.",
+      "authoritative_runtime_schema": "combat_field_map.json",
+      "purpose": [
+        "human-readable documentation",
+        "shared terminology",
+        "conceptual packet modeling",
+        "research coordination"
+      ]
+    }
+  }
+}

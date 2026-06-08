@@ -1,0 +1,1524 @@
+{
+  "ABILITY_ACTIVATED": {
+    "variants": {
+      "14": {
+        "field_count": 14,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 5,
+          "src_name": 1,
+          "dst_name": 6,
+          "ability_id": 2,
+          "ability_name": 3,
+          "list_blob": 13,
+          "coord_x": 10,
+          "coord_y": 11
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "string",
+          "2": "int",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "guid",
+          "6": "quoted_string",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "float",
+          "11": "float",
+          "12": "float",
+          "13": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 5 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=string)",
+          "dst_name -> idx 6 (kind_top=quoted_string)",
+          "ability_id -> idx 2 (kind_top=int)",
+          "ability_name -> idx 3 (kind_top=quoted_string)",
+          "list_blob -> idx 13 (kind_top=listlike)",
+          "coord_x -> idx 10 (kind_top=float)",
+          "coord_y -> idx 11 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_CAST_FAIL": {
+    "variants": {
+      "15": {
+        "field_count": 15,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 5,
+          "src_name": 1,
+          "dst_name": 6,
+          "ability_id": 2,
+          "ability_name": 3,
+          "list_blob": 13,
+          "coord_x": 10,
+          "coord_y": 11
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "guid",
+          "6": "quoted_string",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "float",
+          "11": "float",
+          "12": "float",
+          "13": "listlike",
+          "14": "quoted_string"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 5 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 6 (kind_top=quoted_string)",
+          "ability_id -> idx 2 (kind_top=int)",
+          "ability_name -> idx 3 (kind_top=quoted_string)",
+          "list_blob -> idx 13 (kind_top=listlike)",
+          "coord_x -> idx 10 (kind_top=float)",
+          "coord_y -> idx 11 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_CAST_START": {
+    "variants": {
+      "15": {
+        "field_count": 15,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 5,
+          "src_name": 1,
+          "dst_name": 6,
+          "ability_id": 2,
+          "ability_name": 3,
+          "list_blob": 13,
+          "coord_x": 10,
+          "coord_y": 11
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "guid",
+          "6": "quoted_string",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "float",
+          "11": "float",
+          "12": "float",
+          "13": "listlike",
+          "14": "float"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 5 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 6 (kind_top=quoted_string)",
+          "ability_id -> idx 2 (kind_top=int)",
+          "ability_name -> idx 3 (kind_top=quoted_string)",
+          "list_blob -> idx 13 (kind_top=listlike)",
+          "coord_x -> idx 10 (kind_top=float)",
+          "coord_y -> idx 11 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_CAST_SUCCESS": {
+    "variants": {
+      "14": {
+        "field_count": 14,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 5,
+          "src_name": 1,
+          "dst_name": 6,
+          "ability_id": 2,
+          "ability_name": 3,
+          "list_blob": 13,
+          "coord_x": 10,
+          "coord_y": 11
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "guid",
+          "6": "quoted_string",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "float",
+          "11": "float",
+          "12": "float",
+          "13": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 5 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 6 (kind_top=quoted_string)",
+          "ability_id -> idx 2 (kind_top=int)",
+          "ability_name -> idx 3 (kind_top=quoted_string)",
+          "list_blob -> idx 13 (kind_top=listlike)",
+          "coord_x -> idx 10 (kind_top=float)",
+          "coord_y -> idx 11 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_CHANNEL_FAIL": {
+    "variants": {
+      "15": {
+        "field_count": 15,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 5,
+          "src_name": 1,
+          "dst_name": 6,
+          "ability_id": 2,
+          "ability_name": 3,
+          "list_blob": 13,
+          "coord_x": 10,
+          "coord_y": 11
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "guid",
+          "6": "quoted_string",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "float",
+          "11": "float",
+          "12": "float",
+          "13": "listlike",
+          "14": "quoted_string"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 5 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 6 (kind_top=quoted_string)",
+          "ability_id -> idx 2 (kind_top=int)",
+          "ability_name -> idx 3 (kind_top=quoted_string)",
+          "list_blob -> idx 13 (kind_top=listlike)",
+          "coord_x -> idx 10 (kind_top=float)",
+          "coord_y -> idx 11 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_CHANNEL_START": {
+    "variants": {
+      "15": {
+        "field_count": 15,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 5,
+          "src_name": 1,
+          "dst_name": 6,
+          "ability_id": 2,
+          "ability_name": 3,
+          "list_blob": 13,
+          "coord_x": 10,
+          "coord_y": 11
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "guid",
+          "6": "quoted_string",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "float",
+          "11": "float",
+          "12": "float",
+          "13": "listlike",
+          "14": "float"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 5 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 6 (kind_top=quoted_string)",
+          "ability_id -> idx 2 (kind_top=int)",
+          "ability_name -> idx 3 (kind_top=quoted_string)",
+          "list_blob -> idx 13 (kind_top=listlike)",
+          "coord_x -> idx 10 (kind_top=float)",
+          "coord_y -> idx 11 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_CHANNEL_SUCCESS": {
+    "variants": {
+      "14": {
+        "field_count": 14,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 5,
+          "src_name": 1,
+          "dst_name": 6,
+          "ability_id": 2,
+          "ability_name": 3,
+          "list_blob": 13,
+          "coord_x": 10,
+          "coord_y": 11
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "guid",
+          "6": "quoted_string",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "float",
+          "11": "float",
+          "12": "float",
+          "13": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 5 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 6 (kind_top=quoted_string)",
+          "ability_id -> idx 2 (kind_top=int)",
+          "ability_name -> idx 3 (kind_top=quoted_string)",
+          "list_blob -> idx 13 (kind_top=listlike)",
+          "coord_x -> idx 10 (kind_top=float)",
+          "coord_y -> idx 11 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_DAMAGE": {
+    "variants": {
+      "28": {
+        "field_count": 28,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "amount": 22,
+          "school": 12,
+          "result": 13,
+          "list_blob": 20,
+          "coord_x": 17,
+          "coord_y": 18
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "string",
+          "13": "string",
+          "14": "int",
+          "15": "int",
+          "16": "int",
+          "17": "float",
+          "18": "float",
+          "19": "float",
+          "20": "listlike",
+          "21": "int",
+          "22": "int",
+          "23": "int",
+          "24": "float",
+          "25": "float",
+          "26": "float",
+          "27": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "amount -> idx 22 (kind_top=int)",
+          "school -> idx 12 (kind_top=string)",
+          "result -> idx 13 (kind_top=string)",
+          "list_blob -> idx 20 (kind_top=listlike)",
+          "coord_x -> idx 17 (kind_top=float)",
+          "coord_y -> idx 18 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_DISPEL": {
+    "variants": {
+      "10": {
+        "field_count": 10,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "quoted_string",
+          "8": "float",
+          "9": "string"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_HEAL": {
+    "variants": {
+      "28": {
+        "field_count": 28,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "amount": 21,
+          "school": 12,
+          "result": 13,
+          "list_blob": 20,
+          "coord_x": 17,
+          "coord_y": 18
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "string",
+          "13": "string",
+          "14": "int",
+          "15": "int",
+          "16": "int",
+          "17": "float",
+          "18": "float",
+          "19": "float",
+          "20": "listlike",
+          "21": "int",
+          "22": "int",
+          "23": "int",
+          "24": "float",
+          "25": "float",
+          "26": "float",
+          "27": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "amount -> idx 21 (kind_top=int)",
+          "school -> idx 12 (kind_top=string)",
+          "result -> idx 13 (kind_top=string)",
+          "list_blob -> idx 20 (kind_top=listlike)",
+          "coord_x -> idx 17 (kind_top=float)",
+          "coord_y -> idx 18 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_INTERRUPT": {
+    "variants": {
+      "8": {
+        "field_count": 8,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "quoted_string"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_LIFESTEAL_HEAL": {
+    "variants": {
+      "28": {
+        "field_count": 28,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "amount": 15,
+          "list_blob": 20,
+          "coord_x": 17,
+          "coord_y": 18
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "string",
+          "13": "string",
+          "14": "int",
+          "15": "int",
+          "16": "int",
+          "17": "float",
+          "18": "float",
+          "19": "float",
+          "20": "listlike",
+          "21": "int",
+          "22": "int",
+          "23": "int",
+          "24": "float",
+          "25": "float",
+          "26": "float",
+          "27": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "amount -> idx 15 (kind_top=int)",
+          "list_blob -> idx 20 (kind_top=listlike)",
+          "coord_x -> idx 17 (kind_top=float)",
+          "coord_y -> idx 18 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_PERIODIC_DAMAGE": {
+    "variants": {
+      "28": {
+        "field_count": 28,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "amount": 22,
+          "school": 12,
+          "result": 13,
+          "list_blob": 20,
+          "coord_x": 17,
+          "coord_y": 18
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "string",
+          "13": "string",
+          "14": "int",
+          "15": "int",
+          "16": "int",
+          "17": "float",
+          "18": "float",
+          "19": "float",
+          "20": "listlike",
+          "21": "int",
+          "22": "int",
+          "23": "int",
+          "24": "float",
+          "25": "float",
+          "26": "float",
+          "27": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "amount -> idx 22 (kind_top=int)",
+          "school -> idx 12 (kind_top=string)",
+          "result -> idx 13 (kind_top=string)",
+          "list_blob -> idx 20 (kind_top=listlike)",
+          "coord_x -> idx 17 (kind_top=float)",
+          "coord_y -> idx 18 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ABILITY_PERIODIC_HEAL": {
+    "variants": {
+      "28": {
+        "field_count": 28,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "amount": 22,
+          "school": 12,
+          "result": 13,
+          "list_blob": 20,
+          "coord_x": 17,
+          "coord_y": 18
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "string",
+          "13": "string",
+          "14": "int",
+          "15": "int",
+          "16": "int",
+          "17": "float",
+          "18": "float",
+          "19": "float",
+          "20": "listlike",
+          "21": "int",
+          "22": "int",
+          "23": "int",
+          "24": "float",
+          "25": "float",
+          "26": "float",
+          "27": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "amount -> idx 22 (kind_top=int)",
+          "school -> idx 12 (kind_top=string)",
+          "result -> idx 13 (kind_top=string)",
+          "list_blob -> idx 20 (kind_top=listlike)",
+          "coord_x -> idx 17 (kind_top=float)",
+          "coord_y -> idx 18 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ALLY_DEATH": {
+    "variants": {
+      "8": {
+        "field_count": 8,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "float"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "COMBATANT_INFO": {
+    "variants": {
+      "13": {
+        "field_count": 13,
+        "map": {
+          "snapshot_id": 0,
+          "src_guid": 1,
+          "src_name": 2,
+          "flag_0_1": 3,
+          "class_or_archetype_id": 4,
+          "avg_item_level": 5,
+          "stat_block": 6,
+          "talent_ids": 7,
+          "gem_power_block": 8,
+          "equipment": 9,
+          "hero_id": 10,
+          "player_flag_block": 11,
+          "reserved_blob": 12,
+          "list_blob": 6
+        },
+        "kinds": {
+          "0": "string",
+          "1": "guid",
+          "2": "quoted_string",
+          "3": "int",
+          "4": "int",
+          "5": "float",
+          "6": "listlike",
+          "7": "listlike",
+          "8": "listlike",
+          "9": "listlike",
+          "10": "int",
+          "11": "listlike",
+          "12": "listlike"
+        },
+        "validations": [
+          "snapshot_id -> idx 0 (kind_top=string)",
+          "src_guid -> idx 1 (kind_top=guid)",
+          "src_name -> idx 2 (kind_top=quoted_string)",
+          "flag_0_1 -> idx 3 (kind_top=int)",
+          "class_or_archetype_id -> idx 4 (kind_top=int)",
+          "avg_item_level -> idx 5 (kind_top=float)",
+          "stat_block -> idx 6 (kind_top=listlike)",
+          "talent_ids -> idx 7 (kind_top=listlike)",
+          "gem_power_block -> idx 8 (kind_top=listlike)",
+          "equipment -> idx 9 (kind_top=listlike)",
+          "hero_id -> idx 10 (kind_top=int)",
+          "player_flag_block -> idx 11 (kind_top=listlike)",
+          "reserved_blob -> idx 12 (kind_top=listlike)",
+          "list_blob -> idx 6 (kind_top=listlike)"
+        ],
+        "notes": [
+          "COMBATANT_INFO: applied canonical mapping for 13-field variant",
+          "idx 5 is average equipped item level",
+          "idx 7 contains talent ids",
+          "idx 8 gem power ordering: Red, Purple, Yellow, Green, Blue, White",
+          "gem power values appear to represent accumulated socket/gem contribution totals by color",
+          "idx 9 contains equipped item tuples",
+          "equipment tuple structure: (item_id, item_level, rarity_id, upgrade_track_bucket, item_flags, current_upgrade_level, enhancement_template_id, bonuses)",
+          "item_id identifies the concrete item template including hero/set/slot identity",
+          "item level appears independently scaled from item template identity and follows fixed progression bands",
+          "hero item ids appear grouped into contiguous ranges by hero/content batch",
+          "known hero item ranges: 26xx Elarion, 28xx Ardeos, 30xx-31xx Tariq, 32xx Mara, 33xx Meiko, 34xx-35xx Sylvie, 35xx-36xx Rime, 36xx-37xx Vigour, 38xx-39xx Helena, 45xx-46xx Aeona, 47xx-48xx Xavian",
+          "equipment bonus tuples are shaped as (bonus_type_id, value)",
+          "equipment bonus type 1 = stamina",
+          "equipment bonus type 2 = strength",
+          "equipment bonus type 3 = intellect",
+          "equipment bonus type 4 = agility",
+          "equipment bonus type 10 = crit",
+          "equipment bonus type 14 = haste",
+          "equipment bonus type 15 = expertise",
+          "equipment bonus type 23 = spirit",
+          "equipment bonus type 26 = armor",
+          "rarity_id appears to represent an internal quality tier rather than the displayed item rarity label",
+          "observed internal rarity ids: 0 starter/tutorial, 1 Common, 2 Uncommon, 3 Rare, 4 Epic, 6 Heroic/Legendary tier",
+          "displayed rarity labels are derived from item level bands rather than directly matching rarity_id values",
+          "observed displayed rarity progression by item level: 15-60 Uncommon, 75-120 Rare, 135-180 Epic, 195-240 Champion, 255-330 Heroic",
+          "Legendary items do not appear constrained to the normal item level rarity bands",
+          "weapons and relics cannot contain socketed gems but still participate in upgrade progression",
+          "upgrade_track_bucket appears correlated with item upgrade ceiling bands tied to item level progression",
+          "items may drop partially upgraded and therefore have reduced remaining upgrade headroom",
+          "tuple index 4 appears to behave like a generalized item/system flag field",
+          "tuple index 5 represents the current upgrade level already applied to the dropped item",
+          "tuple index 6 appears correlated with enhancement templates, affixes, socket states, or special item modifier configurations",
+          "idx 10 is hero_id (e.g. 22 = Helena)",
+          "idx 11 contains weapon trait tree and progression tuples shaped like (trait_or_node_id, unlocked_or_rank, empower_or_state_value)",
+          "observed ids 155, 160, 161, 164, and 1558 correlate with weapon abilities or weapon trait tree identifiers",
+          "remaining ids in idx 11 appear to represent weapon trait nodes, unlock states, or empowered progression states"
+        ]
+      }
+    }
+  },
+  "DAMAGE_ABSORBED": {
+    "variants": {
+      "12": {
+        "field_count": 12,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "amount": 6
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "guid",
+          "8": "quoted_string",
+          "9": "int",
+          "10": "quoted_string",
+          "11": "int"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "amount -> idx 6 (kind_top=int)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "DUNGEON_END": {
+    "variants": {
+      "9": {
+        "field_count": 9,
+        "map": {
+          "list_blob": 3
+        },
+        "kinds": {
+          "0": "quoted_string",
+          "1": "int",
+          "2": "int",
+          "3": "listlike",
+          "4": "int",
+          "5": "int",
+          "6": "float",
+          "7": "int",
+          "8": "int"
+        },
+        "validations": [
+          "list_blob -> idx 3 (kind_top=listlike)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "DUNGEON_START": {
+    "variants": {
+      "5": {
+        "field_count": 5,
+        "map": {
+          "list_blob": 3
+        },
+        "kinds": {
+          "0": "quoted_string",
+          "1": "int",
+          "2": "int",
+          "3": "listlike",
+          "4": "int"
+        },
+        "validations": [
+          "list_blob -> idx 3 (kind_top=listlike)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "EFFECT_APPLIED": {
+    "variants": {
+      "19": {
+        "field_count": 19,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "list_blob": 15,
+          "coord_x": 12,
+          "coord_y": 13
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "float",
+          "7": "int",
+          "8": "string",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "float",
+          "13": "float",
+          "14": "float",
+          "15": "listlike",
+          "16": "int",
+          "17": "quoted_string",
+          "18": "int"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "list_blob -> idx 15 (kind_top=listlike)",
+          "coord_x -> idx 12 (kind_top=float)",
+          "coord_y -> idx 13 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "EFFECT_REFRESHED": {
+    "variants": {
+      "21": {
+        "field_count": 21,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "list_blob": 15,
+          "coord_x": 12,
+          "coord_y": 13
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "float",
+          "7": "int",
+          "8": "string",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "float",
+          "13": "float",
+          "14": "float",
+          "15": "listlike",
+          "16": "int",
+          "17": "emptyish",
+          "18": "int",
+          "19": "guid",
+          "20": "quoted_string"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "list_blob -> idx 15 (kind_top=listlike)",
+          "coord_x -> idx 12 (kind_top=float)",
+          "coord_y -> idx 13 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "EFFECT_REMOVED": {
+    "variants": {
+      "19": {
+        "field_count": 19,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "list_blob": 15,
+          "coord_x": 12,
+          "coord_y": 13
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "float",
+          "7": "int",
+          "8": "string",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "float",
+          "13": "float",
+          "14": "float",
+          "15": "listlike",
+          "16": "int",
+          "17": "quoted_string",
+          "18": "int"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "list_blob -> idx 15 (kind_top=listlike)",
+          "coord_x -> idx 12 (kind_top=float)",
+          "coord_y -> idx 13 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ENCOUNTER_END": {
+    "variants": {
+      "3": {
+        "field_count": 3,
+        "map": {
+          "list_blob": 1
+        },
+        "kinds": {
+          "0": "int",
+          "1": "listlike",
+          "2": "int"
+        },
+        "validations": [
+          "list_blob -> idx 1 (kind_top=listlike)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ENCOUNTER_START": {
+    "variants": {
+      "2": {
+        "field_count": 2,
+        "map": {
+          "list_blob": 1
+        },
+        "kinds": {
+          "0": "int",
+          "1": "listlike"
+        },
+        "validations": [
+          "list_blob -> idx 1 (kind_top=listlike)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "EVENT_INVALID": {
+    "variants": {
+      "28": {
+        "field_count": 28,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5,
+          "school": 12,
+          "result": 13,
+          "list_blob": 20,
+          "coord_x": 17,
+          "coord_y": 18
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "string",
+          "13": "string",
+          "14": "int",
+          "15": "int",
+          "16": "int",
+          "17": "float",
+          "18": "float",
+          "19": "float",
+          "20": "listlike",
+          "21": "int",
+          "22": "int",
+          "23": "int",
+          "24": "float",
+          "25": "float",
+          "26": "float",
+          "27": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)",
+          "school -> idx 12 (kind_top=string)",
+          "result -> idx 13 (kind_top=string)",
+          "list_blob -> idx 20 (kind_top=listlike)",
+          "coord_x -> idx 17 (kind_top=float)",
+          "coord_y -> idx 18 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "LOGGING_STARTED": {
+    "variants": {
+      "3": {
+        "field_count": 3,
+        "map": {
+          "ability_id": 0,
+          "ability_name": 1
+        },
+        "kinds": {
+          "0": "int",
+          "1": "string",
+          "2": "int"
+        },
+        "validations": [
+          "ability_id -> idx 0 (kind_top=int)",
+          "ability_name -> idx 1 (kind_top=string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "MAP_CHANGE": {
+    "variants": {
+      "6": {
+        "field_count": 6,
+        "map": {
+          "ability_id": 0,
+          "ability_name": 1,
+          "coord_x": 2,
+          "coord_y": 3
+        },
+        "kinds": {
+          "0": "int",
+          "1": "quoted_string",
+          "2": "float",
+          "3": "float",
+          "4": "float",
+          "5": "float"
+        },
+        "validations": [
+          "ability_id -> idx 0 (kind_top=int)",
+          "ability_name -> idx 1 (kind_top=quoted_string)",
+          "coord_x -> idx 2 (kind_top=float)",
+          "coord_y -> idx 3 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "MARKER_PLACED": {
+    "variants": {
+      "3": {
+        "field_count": 3,
+        "map": {
+          "src_guid": 0,
+          "src_name": 1
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "MARKER_REMOVED": {
+    "variants": {
+      "3": {
+        "field_count": 3,
+        "map": {
+          "src_guid": 0,
+          "src_name": 1
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "int"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "RESOURCE_CHANGED": {
+    "variants": {
+      "11": {
+        "field_count": 11,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "coord_x": 5,
+          "coord_y": 6
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "float",
+          "6": "float",
+          "7": "float",
+          "8": "float",
+          "9": "int",
+          "10": "emptyish"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "coord_x -> idx 5 (kind_top=float)",
+          "coord_y -> idx 6 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "RESURRECT": {
+    "variants": {
+      "7": {
+        "field_count": 7,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "emptyish"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "SWING_DAMAGE": {
+    "variants": {
+      "28": {
+        "field_count": 28,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "amount": 15,
+          "school": 12,
+          "result": 13,
+          "list_blob": 20,
+          "coord_x": 17,
+          "coord_y": 18
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "int",
+          "8": "int",
+          "9": "int",
+          "10": "int",
+          "11": "int",
+          "12": "string",
+          "13": "string",
+          "14": "int",
+          "15": "int",
+          "16": "int",
+          "17": "float",
+          "18": "float",
+          "19": "float",
+          "20": "listlike",
+          "21": "int",
+          "22": "int",
+          "23": "int",
+          "24": "float",
+          "25": "float",
+          "26": "float",
+          "27": "listlike"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "amount -> idx 15 (kind_top=int)",
+          "school -> idx 12 (kind_top=string)",
+          "result -> idx 13 (kind_top=string)",
+          "list_blob -> idx 20 (kind_top=listlike)",
+          "coord_x -> idx 17 (kind_top=float)",
+          "coord_y -> idx 18 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "UNIT_DEATH": {
+    "variants": {
+      "8": {
+        "field_count": 8,
+        "map": {
+          "src_guid": 0,
+          "dst_guid": 2,
+          "src_name": 1,
+          "dst_name": 3,
+          "ability_id": 4,
+          "ability_name": 5
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "guid",
+          "3": "quoted_string",
+          "4": "int",
+          "5": "quoted_string",
+          "6": "int",
+          "7": "float"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "dst_guid -> idx 2 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)",
+          "dst_name -> idx 3 (kind_top=quoted_string)",
+          "ability_id -> idx 4 (kind_top=int)",
+          "ability_name -> idx 5 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "UNIT_DESTROYED": {
+    "variants": {
+      "3": {
+        "field_count": 3,
+        "map": {
+          "src_guid": 0,
+          "src_name": 1
+        },
+        "kinds": {
+          "0": "guid",
+          "1": "quoted_string",
+          "2": "float"
+        },
+        "validations": [
+          "src_guid -> idx 0 (kind_top=guid)",
+          "src_name -> idx 1 (kind_top=quoted_string)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "WORLD_MARKER_PLACED": {
+    "variants": {
+      "3": {
+        "field_count": 3,
+        "map": {
+          "coord_x": 0,
+          "coord_y": 1
+        },
+        "kinds": {
+          "0": "float",
+          "1": "float",
+          "2": "int"
+        },
+        "validations": [
+          "coord_x -> idx 0 (kind_top=float)",
+          "coord_y -> idx 1 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "WORLD_MARKER_REMOVED": {
+    "variants": {
+      "3": {
+        "field_count": 3,
+        "map": {
+          "coord_x": 0,
+          "coord_y": 1
+        },
+        "kinds": {
+          "0": "float",
+          "1": "float",
+          "2": "int"
+        },
+        "validations": [
+          "coord_x -> idx 0 (kind_top=float)",
+          "coord_y -> idx 1 (kind_top=float)"
+        ],
+        "notes": []
+      }
+    }
+  },
+  "ZONE_CHANGE": {
+    "variants": {
+      "4": {
+        "field_count": 4,
+        "map": {},
+        "kinds": {
+          "0": "quoted_string",
+          "1": "int",
+          "2": "int",
+          "3": "emptyish"
+        },
+        "validations": [],
+        "notes": []
+      }
+    }
+  }
+}

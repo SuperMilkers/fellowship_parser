@@ -1,0 +1,3223 @@
+{
+  "heroes": {
+    "aeona": {
+      "hero_name": "Aeona",
+      "id": 24,
+      "role": "healer",
+      "description": "Once an eternal being, Aeona would experience all of time simultaneously, delighting in the trials and hardships of her beloved mortals who overcame adversity to achieve greatness. The gods, in their power, sought to meddle in the lives of mortals, stripping them of free will and playing games with their fates. Aeona stood against them, freeing the mortals from their cruel fates, and being expelled from eternity as punishment and forced to walk a mortal life. She joins the Fellowship to help heal and protect those still writing their fates, manipulating time itself to defy the gods by fighting for tomorrow.",
+      "resources": {
+        "chrona": {
+          "type": "pool"
+        }
+      },
+      "abilities": {
+        "Amend Fate": {
+          "id": 1964,
+          "tooltip": "Redesign an ally's fate as it unfolds, instantly cleansing target ally of 50% of their accumulated stagger stored in Aura of Deferred Fate.\n\nAmend Fate heals the target for 50% of the amount cleansed.\n\nGenerates Mana based on the amount of Stagger cleansed.",
+          "cast_time": "Instant",
+          "range": "30yd range"
+        },
+        "Echoes of Ruin": {
+          "id": 1887,
+          "tooltip": "Release splinters of ruinous energy into the target and up to 2 additional nearby enemies, dealing 270 - 330 magic damage every 2 seconds over 18 seconds.\n\nDEFERRED FATE: RELAY\n100% of any damage dealt by Echoes of Ruin heals an ally within your Aura of Deferred Fate. The lowest health ally is preferred.",
+          "cast_time": "2.0s Cast",
+          "range": "30yd range",
+          "resource_cost": "3 Mana"
+        },
+        "Entropy's Claim": {
+          "id": 1876,
+          "tooltip": "Erode the vitality of target enemy, dealing 2,002 - 2,447 magic damage every 1.5 seconds over 6 seconds as their life force begins to slip away.\n\nDEFERRED FATE: RELAY\n100% of any damage dealt by Entropy's Claim heals an ally within your Aura of Deferred Fate. The lowest health ally is preferred.\n\nEach time Entropy's Claim deals damage, it Generates 4 Chrona.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "cooldown": "20.0s Recharge",
+          "resource_cost": "63 Mana",
+          "resource_generation": [
+            {
+              "amount": 4,
+              "resource": "chrona",
+              "trigger": "per_tick"
+            }
+          ]
+        },
+        "Epoch Break": {
+          "id": 1881,
+          "tooltip": "Invoke the strands of time to reshape a pivotal moment. Time stops for the next 6 seconds, pausing all allies' health bars and halting your cooldowns.\n\nAny Damage and Healing dealt during Epoch Break is stored to be dealt all at once when Epoch Break expires.\n\nDuring Epoch Break, your abilities have no Mana or Chrona costs.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste and +600% Mana Recovery for 20 seconds.",
+          "cast_time": "1.5s Cast",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Flash Revision": {
+          "id": 1927,
+          "tooltip": "Borrow time to mend a single ally, healing them for 14,544 - 17,776.\n\nStagger is applied to the target for 50% of the healing as temporal debt ripples through their being.\n\nGenerates 5 Chrona.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_cost": "88 Mana",
+          "resource_generation": [
+            {
+              "amount": 5,
+              "resource": "chrona",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Fleeting Hour": {
+          "id": 1969,
+          "tooltip": "You step into the flow of time itself, and it quickens at your touch, granting you +50% cooldown acceleration for 20 seconds.\n\nThe cooldown of Fleeting Hour does not count down until its active duration ends.\n\nCan be used during global cooldown and while casting or channeling.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "20.0s Cooldown",
+          "resource_cost": "79 Mana"
+        },
+        "Intercession": {
+          "id": 1814,
+          "tooltip": "Instantly silence all enemies in the target area for 7 seconds.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "300.0s Cooldown",
+          "resource_cost": "98 Mana"
+        },
+        "Oblivion": {
+          "id": 1970,
+          "tooltip": "Instantly unleash a concentrated pulse of destructive temporal energy at the target, shattering the threads of fate around them.\n\nDeals 7,106 - 8,685 magic damage to the target.\n\nDEFERRED FATE: MASS RELAY\n100% of any damage dealt by Oblivion heals all allies within your Aura of Deferred Fate.",
+          "cast_time": "Instant",
+          "range": "30yd range"
+        },
+        "Restore Continuity": {
+          "id": 1973,
+          "tooltip": "Rearrange the flow of events unfolding around you, instantly cleansing all allies of 50% of their accumulated Stagger stored in Aura of Deferred Fate.\n\nRestore Continuity heals each ally for 50% of the amount cleansed.\n\nGenerates Mana based on the amount of Stagger cleansed.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Revert Magic": {
+          "id": 1879,
+          "tooltip": "Remove all Harmful Magic Effects from target ally.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "6.0s Cooldown",
+          "resource_cost": "80 Mana"
+        },
+        "Temporal Barrage": {
+          "id": 1926,
+          "tooltip": "Launch a series of bolts of temporal energy at a single target, each fracturing the flow of fate and turning the tide of battle in your favor.\n\nWhen targeting an enemy, each bolt of Temporal Barrage deals 2,052 - 2,508 magic damage. When targeting an ally, each bolt heals for 7,830 - 9,570.\n\nYou can move while channeling.\n\nDEFERRED FATE: RELAY\n100% of any damage dealt by Temporal Barrage heals an ally within your Aura of Deferred Fate. The lowest health ally is preferred.\n\nGenerates 4 Chrona per bolt.",
+          "cast_time": "2.0s Channel",
+          "range": "30yd range",
+          "cooldown": "12.0s Cooldown",
+          "resource_cost": "61 Mana",
+          "resource_generation": [
+            {
+              "amount": 4,
+              "resource": "chrona",
+              "trigger": "per_bolt"
+            }
+          ]
+        },
+        "Time Shard": {
+          "id": 1889,
+          "tooltip": "Hurl a fragment of condensed time at target enemy, dealing 954 - 1,166 magic damage to it.\n\nDEFERRED FATE: RELAY\n100% of any damage dealt by Time Shard heals an ally within your Aura of Deferred Fate. The lowest health ally is preferred.\n\nGenerates 5 Chrona.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_cost": "1 Mana",
+          "resource_generation": [
+            {
+              "amount": 5,
+              "resource": "chrona",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Time Skip": {
+          "id": 1864,
+          "tooltip": "Swiftly teleport forward a short distance.\n\nCan be used during global cooldown and while casting or channeling.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "15.0s Cooldown"
+        },
+        "Unfolding Doom": {
+          "id": 1890,
+          "tooltip": "Deliver a heavy strike of temporal energy to the target, dealing 3,240 - 3,960 magic damage. Unfolding Doom tears at the threads of their destiny, increasing all damage you deal to them by 20% for 20 seconds.\n\nDEFERRED FATE: RELAY\n100% of any damage dealt by Unfolding Doom heals an ally within your Aura of Deferred Fate. The lowest health ally is preferred.\n\nGenerates 20 Chrona.",
+          "cast_time": "2.0s Cast",
+          "range": "30yd range",
+          "cooldown": "45.0s Recharge",
+          "resource_cost": "82 Mana",
+          "resource_generation": [
+            {
+              "amount": 20,
+              "resource": "chrona",
+              "trigger": "on_cast"
+            }
+          ]
+        }
+      },
+      "talents": [
+        {
+          "id": 592,
+          "description": "When your Entropy's Claim expires it erupts, applying Entropic Burst on all enemies near the target, dealing 210% Intellect magic damage over 9 seconds to them.\n\nDamage is reduced beyond 5 targets.",
+          "column": 0,
+          "name": "Entropic Burst",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 614,
+          "description": "Each time your Oblivion deals damage, it deals an additional 20% damage over 12 seconds, accumulatively.",
+          "column": 1,
+          "name": "Erasure",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 613,
+          "description": "Each time your Time Shard deals damage to a target with Echoes of Ruin active, the cooldown of Temporal Barrage is reduced by 1.0 seconds.",
+          "column": 2,
+          "name": "Kind Rewind",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 539,
+          "description": "Each time you use Chrona you gain 1 stack of Chrona Tap for 9 seconds.\n\nChrona Tap replenishes 1.5% of your Maximum Mana per stack when it expires.\n\nThe duration is not refreshed when stacks are added.",
+          "column": 0,
+          "name": "Chrona Tap",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 540,
+          "description": "Your Time Shard has a 20% chance to grant you Quickening, causing your next Flash Revision to be Free, Instant Cast, and does not apply Stagger.",
+          "column": 1,
+          "name": "Quickening",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 554,
+          "description": "Each time you spend Chrona, you are granted 1 stack of Uchronia.\n\nOnce you have 3 stacks of Uchronia your next Oblivion, Amend Fate, or Restore Continuity is Free.",
+          "column": 2,
+          "name": "Uchronia",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 624,
+          "description": "While Unfolding Doom is active on an enemy, your Haste is increased by +20%.",
+          "column": 0,
+          "name": "Hastening Doom",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 537,
+          "description": "When you are above 50% Chrona you deal 15% more damage with your abilities that do not spend Chrona.\n\nWhen you are below 50% Chrona you generate 25% more Chrona.",
+          "column": 1,
+          "name": "Synchronicity",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 590,
+          "description": "While channeling Temporal Barrage, each tick grants a benefit to Fleeting Hour.\n\nWhile Fleeting Hour is active, its duration is extended by 0.3 seconds.\n\nWhile Fleeting Hour is on cooldown, its cooldown is reduced by 0.3 seconds.",
+          "column": 2,
+          "name": "Temporal Shift",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 612,
+          "description": "When you cast Fleeting Hour, you gain 30 Chrona.",
+          "column": 0,
+          "name": "Surging Chrona",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 557,
+          "description": "You take 10% reduced magic damage.",
+          "column": 1,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 536,
+          "description": "When your Deferred Fate: Relay overheals, you are granted Resonant Fate. The overhealing is stored in Resonant Fate up to a maximum of 1830% Intellect. (max value shown as 100 stacks).\n\nIf your health drops below 50% you are healed for an amount equal to the stored overhealing.\n\nResonant Fate cannot heal you more than once every 120 seconds.",
+          "column": 2,
+          "name": "Resonant Fate",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 622,
+          "description": "While Fleeting Hour is active on you, Temporal Barrage is empowered.\n\nWhen targeting an enemy, Temporal Barrage deals 20% more damage to your primary target and causes additional bolts to hit up to 2 enemies near the target for 30% of the power.\n\nWhen targeting an ally, each bolt of Temporal Barrage cleanses the target of 5% Stagger.",
+          "column": 0,
+          "name": "Paradoxical Twist",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 611,
+          "description": "Any overhealing done by Oblivion on a player applies a shield to them absorbing 50% of the overhealing amount, stacking up to 30% of their maximum health. Oblivion's Embrace lasts for 8 seconds.\n\nOblivion critical strikes deal 20% more damage.",
+          "column": 1,
+          "name": "Oblivion's Embrace",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 621,
+          "description": "When you cast Unfolding Doom, Your next Time Shard, Echoes of Ruin, or Entropy's Claim is enhanced.\n\nTime Shard's cast time is doubled and deals 900% more damage, and generates 900% increased Chrona.\n\nEchoes of Ruin applies to up to 20 targets.\n\nEntropy's Claim Stuns the target while it is active.",
+          "column": 2,
+          "name": "Continuum Shift",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 623,
+          "description": "Each time your Amend Fate or Restore Continuity cleanses Stagger from an ally, they are granted Echoes of Divinity.\n\nEchoes of Divinity clears additional Stagger equal to 9% of the target's max health over 3 seconds.",
+          "column": 0,
+          "name": "Echoes of Divinity",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 553,
+          "description": "You take 10% reduced Area of Effect damage.",
+          "column": 1,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 610,
+          "description": "Your self-healing is increased by 20%.",
+          "column": 2,
+          "name": "Vestige of Truth",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "ardeos": {
+      "hero_name": "Ardeos",
+      "id": 7,
+      "role": "dps",
+      "description": "An exceptional pyromancer too powerful for the academies and too reckless to leave to his own devices. Ardeos joins the Fellowship to prove his flame will forge him into a hero, not an omen of apocalypse.",
+      "resources": {
+        "burning_embers": {
+          "max": 4,
+          "type": "stack"
+        },
+        "cinders": {
+          "type": "stack"
+        }
+      },
+      "abilities": {
+        "Apocalypse": {
+          "id": 1273,
+          "tooltip": "Conjure a major eruption of fire in the targeted area, dealing 19,827 - 24,233 fire damage and applying Searing Blaze to all enemies in a large radius.",
+          "cast_time": "3.0s Cast",
+          "range": "Target Area",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Detonate": {
+          "id": 1275,
+          "tooltip": "Instantly detonate all active fire damage over time effects from Ardeos abilities on enemies, dealing damage equal to 2.5 seconds of average ticking damage to each enemy.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "resource_cost": "1 Burning Embers"
+        },
+        "Engulfing Flames": {
+          "id": 1586,
+          "tooltip": "Engulf your target in flames, dealing 1,556 - 1,901 fire damage every 1.5 seconds for 9 seconds.\n\nGenerates 30 Cinders over its full duration.\n\nCINDERS\nFor every 100 Cinder you generate, you gain 1 Burning Ember, shown in the UI below your character as four orbs. Your Burning Embers are used to cast your powerful Detonate ability.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "cooldown": "20.0s Recharge",
+          "resource_generation": [
+            {
+              "amount": 30,
+              "resource": "cinders",
+              "trigger": "over_duration"
+            }
+          ]
+        },
+        "Fire Frogs": {
+          "id": 1532,
+          "tooltip": "Conjure five Fire Frogs to leap at your enemies dealing 658 - 804 fire damage and burning them for an additional 100% of the initial damage dealt over 12 seconds.\n\nFire Frogs' damage over time cannot critically strike.\n\nEach Fire Frog will perform 3 attacks before dissipating.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Fireflash": {
+          "id": 1265,
+          "tooltip": "Conjure a bright flash of fire in front of the target's eyes, causing them to become Disoriented for 30 seconds.\n\nDisorient\nDisoriented enemies are incapacitated, left to wander around aimlessly for the duration. Any damage dealt to a disoriented enemy will break the effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "24.0s Cooldown"
+        },
+        "Flame Ward": {
+          "id": 1258,
+          "tooltip": "You take 40% reduced damage for 4 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Flickerstep": {
+          "id": 1269,
+          "tooltip": "Swiftly teleport forward a short distance.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "25.0s Recharge",
+          "charges": 2
+        },
+        "Incinerate": {
+          "id": 1270,
+          "tooltip": "A jet of fire erupts from your hands as you channel for 2.5 seconds, dealing 3,033 - 3,707 fire damage every 0.5 seconds to all enemies in a cone in front of you.\n\nEach hit extends the duration of your active damage over time effects by 1.5 seconds on the targets and applies a stacking damage over time to them dealing 369 - 451 fire damage every 3 seconds for 12 seconds. The damage over time portion is increased by +30% for each stack that is applied to an enemy.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste for 20 seconds.",
+          "cast_time": "2.5s Channel",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Infernal Wave": {
+          "id": 1276,
+          "tooltip": "Conjure a fiery wave to cascade toward your target, dealing 1,323 - 1,617 fire damage.\n\nGenerates 40 Cinders.\n\nCINDERS\nFor every 100 Cinder you generate, you gain 1 Burning Ember, shown in the UI below your character as four orbs. Your Burning Embers are used to cast your powerful Detonate ability.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_generation": [
+            {
+              "amount": 40,
+              "resource": "cinders",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Pyromania": {
+          "id": 1623,
+          "tooltip": "Adds an Engulfing Flames effect on the target, and applies it to up to 2 other nearby enemies. Enemies without an already active Engulfing Flames and with the highest amount of health will be highest priority.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "90.0s Cooldown"
+        },
+        "Scorch": {
+          "id": 1263,
+          "tooltip": "Interrupt the target's spellcasting and prevent it from casting for 4 seconds.\n\nMust interrupt a spell, or it will have no effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "20.0s Cooldown"
+        },
+        "Searing Blaze": {
+          "id": 1587,
+          "tooltip": "Target enemy burns for 612 - 749 fire damage every 2 seconds for 24 seconds.\n\nGenerates 12 Cinders over its full duration.\n\nCINDERS\nFor every 100 Cinder you generate, you gain 1 Burning Ember, shown in the UI below your character as four orbs. Your Burning Embers are used to cast your powerful Detonate ability.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "resource_generation": [
+            {
+              "amount": 12,
+              "resource": "cinders",
+              "trigger": "over_duration"
+            }
+          ]
+        },
+        "Wildfire": {
+          "id": 1267,
+          "tooltip": "All damage over time effects from your hero abilities tick 20% faster for 9 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "60yd range",
+          "cooldown": "45.0s Cooldown"
+        },
+        "Pyromania: Double Dot": {
+          "id": 1567,
+          "tooltip": "For the next 7 seconds, your Engulfing Flames is instant cast and also applies Searing Blaze to the target.\n\nWhen used on an enemy that already has both Engulfing Flames and Searing Blaze active on them, you instantly deal an additional 203% intellect damage to the target and generate 45 Cinders.\n\nCan be used during global cooldown and while casting",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Recharge",
+          "charges": 2
+        },
+        "Fireball": {
+          "id": 1581,
+          "tooltip": "Deals periodic fire damage every 2 seconds.",
+          "cast_time": "Instant",
+          "range": "Self"
+        }
+      },
+      "talents": [
+        {
+          "id": 162,
+          "description": "Each time your Fire Ball burns an enemy with its damage over time effect, the duration of your Engulfing Flames and Searing Blaze is extended by 0.5 seconds.",
+          "column": 0,
+          "name": "Slow Burn",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 158,
+          "description": "Your Fire Frogs ability conjures 1 additional frog and all your Fire Frogs now leap on enemies 1 additional time.\n\nFire Frogs deal 10% more damage.",
+          "column": 1,
+          "name": "Frog Squad",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 160,
+          "description": "Your Fire Ball deals 60% more damage.",
+          "column": 2,
+          "name": "Great Balls of Fire",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 617,
+          "description": "Each time you cast Detonate the duration of any of your active Searing Blaze effects are extended by 1.5 seconds up to the maximum duration.",
+          "column": 0,
+          "name": "Backdraft",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 159,
+          "description": "Your Infernal Wave hits cause all enemies near the target with Searing Blaze active on them to flare up, taking 50% of the damage that Infernal Wave dealt to the initial target.",
+          "column": 1,
+          "name": "Flare Up",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 184,
+          "description": "Each time your Searing Blaze deals damage to an enemy, the cooldown of Fire Ball is reduced by 0.1 seconds.",
+          "column": 2,
+          "name": "Crash and Burn",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 145,
+          "description": "Each tick of Searing Blaze on a target increases the damage it deals by 4% up to a maximum of 40% increased damage at 10 stacks.\n\nAll stacks are lost when Searing Blaze is removed from the target.",
+          "column": 0,
+          "name": "Agonizing Blaze",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 149,
+          "description": "All damage over time effects applied to enemies by your abilities gain +20% critical strike chance.\n\nFire Frogs and Fire Ball also gain a 15% chance to critically strike with their damage over time effects.",
+          "column": 1,
+          "name": "Firestarter",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 150,
+          "description": "Your Engulfing Flames now has 2 charges.\n\nThe duration of your Engulfing Flames is increased by 3 seconds.",
+          "column": 2,
+          "name": "Undying Flame",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 152,
+          "description": "Your Flame Ward's duration is extended to 6 seconds and now applies an absorb on you for 30% of your maximum health that lasts for 6 seconds.\n\nThe absorb is applied again when Flame Ward expires.",
+          "column": 0,
+          "name": "Fiery Resilience",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 183,
+          "description": "Your Infernal Wave has +20% increased critical strike chance and its critical strikes burn the target for 60% of the damage it dealt over 24 seconds.",
+          "column": 1,
+          "name": "Crackling Inferno",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 155,
+          "description": "You take 10% reduced magic damage.",
+          "column": 2,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 226,
+          "description": "The cooldown of your Engulfing Flames is reduced by 0.25 seconds each time your Searing Blaze deals damage to an enemy and by 1 second each time you cast Infernal Wave.",
+          "column": 0,
+          "name": "Rolling Flames",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 146,
+          "description": "Each time one of your damage over time effects critically strikes, you have a 8% chance to spawn a Fire Frog to leap toward your enemies.",
+          "column": 1,
+          "name": "Pyrophibian Frenzy",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 157,
+          "description": "Your Detonate casts have a chance to instantly grant you 1 charge of Fire Ball and cause your next Fire Ball to have +100% critical strike chance. (1.5 PPM)\n\nGRIEVOUS CRITICAL STRIKE\nAny critical strike chance you have beyond 100% causes a grievous critical strike. Grievous critical strikes increase the base damage of the hit by an amount equal to the overflowing critical strike chance.",
+          "column": 2,
+          "name": "Reign of Fire",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 151,
+          "description": "Your Infernal Wave deals +15% increased damage for each of your unique damage over time effects that are active on the target.",
+          "column": 0,
+          "name": "Intensifying Inferno",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 156,
+          "description": "You take 10% reduced Area of Effect damage.",
+          "column": 1,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 153,
+          "description": "Each tick of Searing Blaze & Engulfing Flames has a 4% chance to have +100% critical strike chance.\n\nThe chance for Spontaneous Combustion to trigger is increased by +1% for every 5% critical strike chance you have.\n\nGRIEVOUS CRITICAL STRIKE\nAny critical strike chance you have beyond 100% causes a grievous critical strike. Grievous critical strikes increase the base damage of the hit by an amount equal to the overflowing critical strike chance.",
+          "column": 2,
+          "name": "Spontaneous Combustion",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "elarion": {
+      "hero_name": "Elarion",
+      "id": 2,
+      "role": "dps",
+      "description": "A sentinel of starlight, Elarion Beau'ghai has walked the world for millennia as the surviving half of an ancient myth that shaped the world. He joins the Fellowship to watch over those who might one day fall to the same corrupting power he is fated to stop.",
+      "resources": {
+        "focus": {
+          "type": "pool"
+        }
+      },
+      "abilities": {
+        "Celestial Shot": {
+          "id": 1301,
+          "tooltip": "Fire a magical arrow at target enemy, dealing 2,591 - 3,166 magic damage to it.\n\nCELESTIAL IMPETUS\nYour Focused Shot hits have a chance to grant you Celestial Impetus for 15 seconds, causing your next Celestial Shot to be Free and apply 3 stacks of Lunarlight Mark to the target. You can have up to 2 charges of Celestial Impetus at any one time. (2.0 PPM)",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "resource_cost": "15 Focus"
+        },
+        "Disrupt": {
+          "id": 1308,
+          "tooltip": "Interrupt target casting enemy and prevent them from casting for 4 seconds. Must interrupt a spell, or it will have no effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "20.0s Cooldown"
+        },
+        "Event Horizon": {
+          "id": 1584,
+          "tooltip": "The power of the stars flows through you as you prepare to decimate your foes. For the next 20 seconds, you deal 20% more damage, gain cooldown acceleration equal to your Haste and all Focus costs are reduced by 50%.\n\nWhile Event Horizon is active, your Highwind Arrow reduces the cooldown of Heartseeker Barrage by 0.5 seconds, and every hit from your Heartseeker Barrage reduces the cooldown of Starfall Volley by 1 second.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste for 20 seconds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Focused Shot": {
+          "id": 1315,
+          "tooltip": "Fire a well-aimed arrow at target enemy, dealing 1,212 - 1,481 physical damage.\n\nGenerates 20 Focus.\n\nFOCUS\nFocus is a resource shown on the UI under your hero as a bar of celestial energy. Many of your abilities require Focus to use. Focus is passively generated over time. The generation rate is affected by your haste.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_generation": [
+            {
+              "amount": 20,
+              "resource": "focus",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Grappling Arrow": {
+          "id": 125,
+          "tooltip": "Fire a Grappling Arrow at the targeted area. Once the arrow lands, it grapples and pulls all enemies within an 800 radius to the arrow's location and reduces their movement speed by 65% for 8 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "90.0s Recharge"
+        },
+        "Heartseeker Barrage": {
+          "id": 1312,
+          "tooltip": "Let loose a barrage of arrows in quick succession at your target, dealing 1,124 - 1,373 physical damage every 0.2 seconds for 2 seconds while channeling.\n\nDamage dealt by Heartseeker Barrage that triggers a Lunarlight Salvo has a 20% chance to cause it to erupt, dealing 2,033 - 2,485 magic damage to up to 12 enemies near the target.\n\nCannot be used while rolling",
+          "cast_time": "2.0s Channel",
+          "range": "30yd range",
+          "cooldown": "20.0s Cooldown",
+          "resource_cost": "30 Focus"
+        },
+        "Highwind Arrow": {
+          "id": 1313,
+          "tooltip": "Fire a Highwind Arrow, dealing 8,370 - 10,230 physical damage to target enemy. Highwind Arrow ricochets to up to 2 additional enemies near your target, dealing 5,859 - 7,161 physical damage to them.\n\nHighwind Arrow gains cooldown acceleration equal to your Haste.",
+          "cast_time": "2.0s Cast",
+          "range": "30yd range",
+          "cooldown": "15.0s Recharge",
+          "charges": 3,
+          "resource_cost": "30 Focus"
+        },
+        "Lunarlight Mark": {
+          "id": 1310,
+          "tooltip": "Instantly apply 3 stacks of Lunarlight Mark that lasts for 15 seconds to target enemy and up to 11 additional enemies near your target.\n\nAbility damage you deal to enemies with Lunarlight Mark has a 25% chance to trigger Lunarlight Salvo, causing a beam of celestial energy to strike them from above, dealing 2,033 - 2,485 magic damage. Critical strikes have a 50% chance to trigger Lunarlight Salvo.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Lunarlight Salvo": {
+          "id": 1309,
+          "tooltip": "Lunarlight Mark triggered.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Multishot": {
+          "id": 1318,
+          "tooltip": "Fire multiple arrows at your enemies, each dealing 2,173 - 2,656 physical damage to them.\n\nWhen your Highwind Arrow ricochets to at least 3 enemies, you gain 1 charge of Multishot.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "resource_cost": "20 Focus"
+        },
+        "Pathfinder's Resilience": {
+          "id": 1302,
+          "tooltip": "You take 40% reduced damage for 4 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Roll": {
+          "id": 1311,
+          "tooltip": "Swiftly roll in the direction you are moving. Roll does not cancel casting or channeling abilities.\n\nCan be used during global cooldown and while casting",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "8.0s Recharge",
+          "charges": 3
+        },
+        "Shoot": {
+          "id": 1303,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "minimal_effect": true
+        },
+        "Skystrider's Grace": {
+          "id": 1304,
+          "tooltip": "Your Haste is increased by +30% for 20 seconds.\n\nCan be used during global cooldown and while casting or channeling.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "120.0s Cooldown"
+        },
+        "Skystrider's Supremacy": {
+          "id": 1398,
+          "tooltip": "For the next 4 seconds you are enraptured in celestial energy, causing your Multishot ability to shoot Empowered Multishot.\n\nCan be used during global cooldown\n\nEMPOWERED MULTISHOT\nEmpowered Multishot always fires at least 3 arrows regardless of how many targets are in range, costs 50% less Focus, and deals magic damage.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "45.0s Cooldown"
+        },
+        "Starfall Volley": {
+          "id": 126,
+          "tooltip": "Fire a volley of celestial arrows into the sky that pelt the area around target enemy for 8 seconds, dealing 977 - 1,195 magic damage every 1 second to the target and any nearby enemies.\n\nStarfall Volley follows the target for its duration.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "30.0s Cooldown",
+          "resource_cost": "30 Focus"
+        }
+      },
+      "talents": [
+        {
+          "id": 167,
+          "description": "Your Focused Shot has a 20% chance to generate 1 Empowered Multishot and all your Empowered Multishots deal +25% increased damage.\n\nEMPOWERED MULTISHOT\nYour next Multishot has 50% reduced Focus cost and always fires at least 3 arrows regardless of how many targets are in range.",
+          "column": 0,
+          "name": "Focused Expanse",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 201,
+          "description": "Your Heartseeker Barrage arrows ricochet to 1 additional nearby enemy. Ricochets have 70% of the power of the initial hit.",
+          "column": 1,
+          "name": "Piercing Seekers",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 169,
+          "description": "Each time you cast Highwind Arrow, you gain 1 stack of Final Crescendo. At 3 stacks, your next Highwind Arrow consumes all stacks, causing it to deal +100% increased damage and increasing the maximum number of ricochets up to 7.",
+          "column": 2,
+          "name": "Final Crescendo",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 200,
+          "description": "While Starfall Volley is active, your Skystrider's Grace has 100% increased cooldown recovery.",
+          "column": 0,
+          "name": "Skylit Grace",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 128,
+          "description": "Your Heartseeker Barrage channel time is increased by 0.5 seconds and its critical strike chance is increased by +20%.",
+          "column": 1,
+          "name": "Fusillade",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 132,
+          "description": "Each time you cast Celestial Shot or Multishot the cooldown of Highwind Arrow & Heartseeker Barrage is reduced by 1 second.",
+          "column": 2,
+          "name": "Skyward Munitions",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 124,
+          "description": "Each time your Multishot deals damage to an enemy, the cooldown of your Starfall Volley is reduced by 0.3 seconds.",
+          "column": 0,
+          "name": "Repeating Stars",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 130,
+          "description": "Your Heartseeker Barrage hits have twice the chance to trigger Lunarlight Salvo when dealing damage to enemies with Lunarlight Mark active.\n\nAdditionally, your Lunarlight Salvo deals +30% increased damage.",
+          "column": 1,
+          "name": "Lunar Fury",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 202,
+          "description": "Your Highwind Arrow has a 40% chance to have +100% increased critical strike chance.\n\nGRIEVOUS CRITICAL STRIKE\nAny critical strike chance you have beyond 100% causes a grievous critical strike. Grievous critical strikes increase the base damage of the hit by an amount equal to the overflowing critical strike chance.",
+          "column": 2,
+          "name": "Lethal Shots",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 131,
+          "description": "The duration of Pathfinder's Resilience is increased to 8 seconds and all dispellable harmful magic effects are instantly removed from you and again upon expiration.",
+          "column": 0,
+          "name": "Path of Twilight",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 203,
+          "description": "Your Starfall Volley hits have twice the chance to trigger Lunarlight Salvo when dealing damage to enemies with Lunarlight Mark active.\n\nAdditionally, your Lunarlight Salvo has +40% increased critical strike chance.",
+          "column": 1,
+          "name": "Lunarlight Affinity",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 134,
+          "description": "You take 10% less magic damage.",
+          "column": 2,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 136,
+          "description": "Your Skystrider's Supremacy's cooldown is reduced by 20 seconds and grants 4 charges of Empowered Multishot that last for up to 15 seconds.\n\nWhile Fervent Supremacy is active, your Multishot deals +25% increased damage.",
+          "column": 0,
+          "name": "Fervent Supremacy",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 168,
+          "description": "When your Celestial Shot consumes Celestial Impetus the cooldown of your Heartseeker Barrage is reset and you gain Impending Heartseeker.\n\nIMPENDING HEARTSEEKER\nYour Heartseeker Barrage deals +10% increased damage with each arrow during its channel.",
+          "column": 1,
+          "name": "Impending Heartseeker",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 126,
+          "description": "Your Lunarlight Mark ability grants you Resurgent Winds.\n\nResurgent Winds grants you 1 charge of Highwind Arrow and causes your next Highwind Arrow to be instant cast, cost no Focus, and deal 50% more damage against targets with Lunarlight Mark active.\n\nResurgent Winds lasts for 15 seconds and stacks up to 2 times.",
+          "column": 2,
+          "name": "Resurgent Winds",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 164,
+          "description": "Your attacks and abilities have +20% additional critical strike chance when striking targets below 30% health.",
+          "column": 0,
+          "name": "Last Lights",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 135,
+          "description": "You take 10% less Area of Effect damage.",
+          "column": 1,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 165,
+          "description": "Your Grappling Arrow now has 2 charges, but its recharge time is increased to 120 seconds.\n\nGrappling Arrow gains cooldown acceleration equal to your Haste.",
+          "column": 2,
+          "name": "The Weight of Gravity",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "helena": {
+      "hero_name": "Helena",
+      "id": 22,
+      "role": "tank",
+      "description": "Disillusioned after the Twelve Year War, Helena wandered the world fighting back evil where noble apathy or cruelty allowed it to fester. The Warmaster joins the Fellowship to face threats she could not defeat alone. Helena is a stern presence, maintaining a seasoned warrior’s discipline and distance from her comrades lest she suffer the burden of loss again.",
+      "resources": {
+        "toughness": {
+          "scales": "strength",
+          "type": "bar"
+        }
+      },
+      "abilities": {
+        "Attack": {
+          "id": 978,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "minimal_effect": true
+        },
+        "Bash": {
+          "id": 976,
+          "tooltip": "Interrupt the target's spellcasting and prevent it from casting for 4 seconds.\n\nMust interrupt a spell, or it will have no effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "12.0s Cooldown"
+        },
+        "Charge": {
+          "id": 974,
+          "tooltip": "Charge at target enemy, dealing 2,830 - 3,459 physical damage and Stunning them for 2 seconds.\n\nVETERAN OF WAR\nCharge reduces the cooldown of your Shield Slam, Shield Throw, Shields Up, and Shockwave abilities by 6 seconds.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "20.0s Cooldown"
+        },
+        "Grand Melee": {
+          "id": 1465,
+          "tooltip": "For the next 10 seconds, Incite all enemies in a large radius around you, forcing them to only use auto attacks and only attack you.\n\nAll allies within the radius of Grand Melee take 20% reduced magic damage while it is active.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "120.0s Cooldown"
+        },
+        "Hold the Line": {
+          "id": 975,
+          "tooltip": "Instantly resets the cooldown of your Shield Slam ability and causes your next Shield Slam within 12 seconds to be Empowered.\n\nEmpowered Shield Slam\nYour next Shield Slam applies a barrier on you, absorbing up to 34,870 damage taken for 8 seconds. Your Toughness is not reduced while the barrier is active.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Recharge"
+        },
+        "Iron Wall": {
+          "id": 973,
+          "tooltip": "Your Toughness cannot be reduced for 12 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "90.0s Cooldown"
+        },
+        "Measured Strike": {
+          "id": 980,
+          "tooltip": "Strike target enemy with your sword, dealing 556 - 679 physical damage to the target and nearby enemies.\n\nVETERAN OF WAR\nMeasured Strike reduces the cooldown of your Shield Slam and Shield Throw abilities by 1.5 seconds.",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Power Strike": {
+          "id": 982,
+          "tooltip": "Perform a heavy strike, dealing 3,157 - 3,858 physical damage to the target.\n\nVETERAN OF WAR\nPower Strike reduces the cooldown of your Shield Slam and Shield Throw abilities by 1.5 seconds.",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "6.0s Cooldown"
+        },
+        "Razor Crash": {
+          "id": 1615,
+          "tooltip": "The first hit of your Shield Throw triggers an explosion of metal, dealing damage equal to 40% of the hit that triggered it to the target and up to 7 additional nearby enemies.\n\nRazor Shrapnel applies Agonizing Wound to targets, reducing the damage they deal to you by 20% for 5 seconds.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Razor Shrapnel": {
+          "id": 1613,
+          "tooltip": "Your Shield Throw hits have a 10% chance to trigger an explosion of metal, dealing damage equal to 50% of the Shield Throw hit that triggered the explosion to the target and other enemies within 500 radius of the target.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Shield Slam": {
+          "id": 977,
+          "tooltip": "Deals 3,362 - 4,109 physical damage to your target and 593 - 724 physical damage to other enemies near your target.\n\nShield Slam gains cooldown acceleration equal to your Haste.\n\nShield Slam generates 20% Toughness.\n\nLINGERING CONCUSSION\nShield Slam applies Lingering Concussion to your main target, causing them to deal 3% reduced damage to you for 12 seconds. Lingering Concussion stacks up to 5 times.\n\nTOUGHNESS\nToughness is displayed as a bar to the right of your character. The more Toughness you have, the less damage Helena takes. Your maximum Toughness value is equal to 770% strength. Every 1% of Critical Strike, Haste, Expertise, and Spirit you have further increases the final amount by 2%.\n\nVETERAN OF WAR\nShield Slam reduces the cooldown of your Shockwave ability by 3.0 seconds.",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "7.5s Recharge",
+          "charges": 2
+        },
+        "Shield Throw": {
+          "id": 985,
+          "tooltip": "Throw your shield at target enemy dealing 2,673 - 3,267 physical damage to the target. The shield bounces to up to 5 additional nearby enemies.\n\nVETERAN OF WAR\nShield Throw reduces the cooldown of your Shockwave ability by 3.0 seconds.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "21.0s Cooldown"
+        },
+        "Shields Up": {
+          "id": 984,
+          "tooltip": "Raise your shield, increasing your Toughness by 60% and increasing your Block chance by 25% for 12 seconds.\n\nShields Up gains cooldown acceleration equal to your Haste.\n\nEach time you successfully Block an attack, you generate 3% Toughness.\n\nTOUGHNESS\nToughness is displayed as a bar to the right of your character. The more Toughness you have, the less damage Helena takes. Your maximum Toughness value (1) is equal to 770% strength. Every 1% of Critical Strike, Haste, Expertise, and Spirit you have further increases the final amount by 2%.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Recharge",
+          "charges": 2
+        },
+        "Shockwave": {
+          "id": 979,
+          "tooltip": "Slam sword and shield together creating a forceful explosion, dealing 2,999 - 3,666 physical damage to enemies in a large radius.\n\nEnemies that take damage from Shockwave have reduced movement speed for 5 seconds, starting at 90% and diminishing by 10% every 0.5 seconds.\n\nVETERAN OF WAR\nShockwave reduces the cooldown of your Shields Up ability by 6 seconds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Siegebreaker": {
+          "id": 1515,
+          "tooltip": "For the next 20 seconds, the cooldown reduction granted by your Veteran of War is doubled.\n\nWhile Siegebreaker is active, you take 25% reduced damage and your Shield Slam, Shield Throw and Shockwave abilities deal 25% increased damage.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste for 20 seconds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Sweeping Strike": {
+          "id": 981,
+          "tooltip": "Deals 2,939 - 3,592 physical damage to your target and other nearby enemies.\n\nEnemies hit by Sweeping Strike bleed for 471 - 576 physical damage every 1.5 seconds for 12 seconds.",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Taunt": {
+          "id": 966,
+          "tooltip": "Taunt the target, forcing it to attack you for 6 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "8.0s Cooldown"
+        }
+      },
+      "talents": [
+        {
+          "id": 207,
+          "description": "Each time you Block an attack with your shield, you have a chance to reset the cooldown of Shield Throw and cause your next Shield Throw within 12 seconds to deal 20% increased damage.\n\n(2.0 PPM)",
+          "column": 0,
+          "name": "The Best Defense",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 208,
+          "description": "The cooldown of your Shields Up and Shield Throw abilities are reduced relative to the amount of damage you mitigate with Toughness.",
+          "column": 1,
+          "name": "Shield Mastery",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 209,
+          "description": "Your Power Strike has a chance to instantly replenish 1 charge of Shield Slam and grant you Empowered Shield Slam for 12 seconds, causing your next Shield Slam to apply an absorb on you equal to 2000% strength that lasts for 8 seconds.\n\n(1.0 PPM)",
+          "column": 2,
+          "name": "Sword & Board",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 217,
+          "description": "Your Armor is increased by 20%.",
+          "column": 0,
+          "name": "Reinforced Steel",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 211,
+          "description": "Your block chance is increased by 10%.",
+          "column": 1,
+          "name": "Guarded Veteran",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 212,
+          "description": "Your Power Strike and Shield Slam deal 15% more damage.",
+          "column": 2,
+          "name": "Punishing Strikes",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 213,
+          "description": "Enemies that take damage from your Shockwave ability take 30% more damage from you for 5 seconds.",
+          "column": 0,
+          "name": "Aftershock",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 215,
+          "description": "Enemies afflicted by your Sweeping Strike's bleed have 20% reduced attack speed and your Power Strike deals 200% more damage to them.",
+          "column": 1,
+          "name": "Sharpened Blade",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 390,
+          "description": "While your Empowered Shield Slam's absorb is active on you, you take 20% reduced damage & enemies that attack you take 50% Strength physical damage.",
+          "column": 2,
+          "name": "Unscarred Soul",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 210,
+          "description": "Your Hold the Line cooldown is reduced by 6 seconds each time you use Shields Up.",
+          "column": 0,
+          "name": "High Command",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 216,
+          "description": "You take 10% reduced magic damage.",
+          "column": 1,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 214,
+          "description": "Your Shield Throw has +20% additional critical strike chance and deals 100% increased damage to the first target it hits.",
+          "column": 2,
+          "name": "Skull Cracker",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 219,
+          "description": "When your Toughness has reduced an amount of damage equal to 30% of your Maximum Health, you gain 20% increased Strength for 8 seconds.",
+          "column": 0,
+          "name": "Second Wind",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 14,
+          "description": "While Siegebreaker is active you deal 25% more damage and your damage reduction from Toughness is shared with all allies.\n\nEach time you use your Shield Throw ability you generate 2 Spirit Points.",
+          "column": 1,
+          "name": "Martial Command",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 220,
+          "description": "While Shields Up is active you gain an additional +20% chance to block, all healing effects on you are increased by 20%, and your Shield Slam deals 40% increased damage.",
+          "column": 2,
+          "name": "Gleaming Shield",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 221,
+          "description": "Your maximum Toughness and toughness generation is increased by 20%.",
+          "column": 0,
+          "name": "Front Line Defender",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 222,
+          "description": "Your Grand Melee ability has 20% reduced cooldown.",
+          "column": 1,
+          "name": "Master of War",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 223,
+          "description": "Your Shockwave deals 20% more damage.",
+          "column": 2,
+          "name": "Greater Shockwave",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "mara": {
+      "hero_name": "Mara",
+      "id": 11,
+      "role": "dps",
+      "description": "Hunted across continents, Mara hides from unseen pursuers who manipulate life and death from the shadows. She joins the Fellowship seeking refuge and vengeance, under a new identity, against those who pull the strings of fate.",
+      "resources": {
+        "combo_points": {
+          "max": 6,
+          "type": "stack"
+        }
+      },
+      "abilities": {
+        "Arachnid Assault": {
+          "id": 1212,
+          "tooltip": "Deal 772 - 943 physical damage to all targets in a radius around Mara. The damage is increased per combo point spent.\n\n1 Combo Point: +20% damage\n2 Combo Points: +40% damage\n3 Combo Points: +60% damage\n4 Combo Points: +80% damage\n5 Combo Points: +100% damage\n6 Combo Points: +120% damage",
+          "cast_time": "Instant",
+          "range": "8yd range",
+          "resource_cost": "45 Energy"
+        },
+        "Attack": {
+          "id": 1209,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "minimal_effect": true
+        },
+        "Backstab": {
+          "id": 1129,
+          "tooltip": "Deals 896 - 1,095 physical damage to target enemy. Deals 40% more damage when attacking from behind.\n\nGenerates 2 Combo Points. Critical Strikes generate 3 Combo Points.",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "resource_cost": "20 Energy",
+          "resource_generation": [
+            {
+              "amount": 2,
+              "resource": "combo_points",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Brooding Shadows": {
+          "id": 1130,
+          "tooltip": "Instantly enter Stealth, becoming more difficult for enemies to detect you. When used in combat, Brooding Shadows triggers a 15 second cooldown.\n\nCan be used during global cooldown\n\nBrooding Shadows gains cooldown acceleration equal to your Haste.\n\nYour Backstab, Widow's Bite and Skittering Blades abilities each apply poison when used from stealth.\n\nBackstab - Caustic Poison:\nInstantly deal 4,028 - 4,923 poison damage and generate 6 Combo Points.\n\nWidow's Bite - Seething Poison:\nApplies Seething Poison to the target, dealing 1,004 - 1,227 poison damage every 2 seconds for 60 seconds. While Seething Poison is active on any enemy, you gain Predator's Rush, granting you 40% increased Energy Regeneration. Seething Poison can only be active on 1 target at a time.\n\nSkittering Blades - Volatile Poison:\nApplies Volatile Poison to all enemies hit by your Skittering Blades, dealing 2,456 poison damage over 6 seconds. Upon expiration, Volatile Poison erupts dealing 561 - 686 poison damage to the target and nearby enemies within a 500 radius.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "15.0s Recharge",
+          "charges": 2
+        },
+        "Enveloping Web": {
+          "id": 1128,
+          "tooltip": "Stun target enemy for 4 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Final Stratagem": {
+          "id": 1468,
+          "tooltip": "Your Energy and Combo Points are instantly refilled and all your Hero Ability cooldowns are reset.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "180.0s Cooldown"
+        },
+        "Hemorrhaging Strike": {
+          "id": 1208,
+          "tooltip": "Strike the target dealing 2,457 - 3,003 physical damage and apply a bleed dealing 968 - 1,183 physical damage every 3 seconds for 12 seconds. The bleed's duration is increased per combo point spent.\n\n1 Combo Point: 15 seconds\n2 Combo Points: 18 seconds\n3 Combo Points: 21 seconds\n4 Combo Points: 24 seconds\n5 Combo Points: 27 seconds\n6 Combo Points: 30 seconds\n\nEach tick of Hemorrhaging Strike's bleed replenishes 5 energy.",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "resource_cost": "20 Energy"
+        },
+        "Kick": {
+          "id": 1200,
+          "tooltip": "Interrupt the target's spellcasting and prevent it from casting for 4 seconds.\n\nMust interrupt a spell, or it will have no effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "16.0s Cooldown"
+        },
+        "Maiden of Death": {
+          "id": 1206,
+          "tooltip": "For the next 10 seconds, you deal 20% more damage and all combo point generating abilities generate 6 Combo Points.\n\nAdditionally, your Energy Generation is increased by 20% while Maiden of Death is active.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Recharge"
+        },
+        "Matriarch Macabre": {
+          "id": 1420,
+          "tooltip": "For the next 20 seconds, you deal 20% more damage and your Queen's Fang and Arachnid Assault abilities summon two shadowy clones that both imitate the attack for 50% of your power.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste for 20 seconds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Queen's Fang": {
+          "id": 1201,
+          "tooltip": "Deals 2,269 - 2,773 physical damage to target enemy. Damage increased for each combo point spent.\n\n1 Combo Point: +20% damage\n2 Combo Points: +40% damage\n3 Combo Points: +60% damage\n4 Combo Points: +80% damage\n5 Combo Points: +100% damage\n6 Combo Points: +120% damage",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "resource_cost": "40 Energy"
+        },
+        "Shadow Protection": {
+          "id": 1133,
+          "tooltip": "You take 40% reduced damage for 4 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Skittering Blades": {
+          "id": 1213,
+          "tooltip": "Spins and throws daggers in all directions, dealing 725 - 886 physical damage to all nearby enemies.\n\nGenerates 1 Combo Point for each enemy hit. Critical Strikes generate 2 Combo Points.",
+          "cast_time": "Instant",
+          "range": "8yd range",
+          "resource_cost": "35 Energy",
+          "resource_generation": [
+            {
+              "amount": 1,
+              "resource": "combo_points",
+              "trigger": "per_enemy_hit"
+            }
+          ]
+        },
+        "Stalker Step": {
+          "id": 1205,
+          "tooltip": "Swiftly teleport behind target enemy or player and increase your movement speed by 50% for 4 seconds.\n\nStalker Step does not break Stealth.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "30.0s Recharge",
+          "charges": 2
+        },
+        "Vexira's Venom": {
+          "id": 1616,
+          "tooltip": "Your Queen's Fang and Arachnid Assault critical strikes apply Vexira's Venom to enemies, adding 25% of the initial damage accumulatively as poison damage dealt over 6 seconds.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Widow's Bite": {
+          "id": 1207,
+          "tooltip": "Plunges both daggers into single target, dealing 1,306 - 1,597 physical damage with the right hand and 972 - 1,188 physical damage with the left hand.\n\nWidow's Bite gains cooldown acceleration equal to your Haste.\n\nGenerates 2 Combo Points with each strike. Critical Strikes generate 3 Combo Points.\n\nGenerates 30 Energy",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "9.0s Recharge",
+          "charges": 3,
+          "resource_generation": [
+            {
+              "amount": 2,
+              "resource": "combo_points",
+              "trigger": "per_strike"
+            },
+            {
+              "amount": 30,
+              "resource": "energy",
+              "trigger": "on_cast"
+            }
+          ]
+        }
+      },
+      "talents": [
+        {
+          "id": 108,
+          "description": "When your Hemorrhaging Strike bleed is applied to an enemy you gain +10% Haste.\n\nYou gain an additional +2% haste for every additional enemy that has your Hemorrhaging Strike bleed applied, up to a maximum of bonus of +20% haste.",
+          "column": 0,
+          "name": "Red Ledger",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 206,
+          "description": "Each Combo Point you spend has a 3% chance to cause you to coat the ground in front of you with a Corrosive Spill for 3 seconds.\n\nEnemies that stand in Corrosive Spill take 90% Agility poison damage every 1.5 seconds.",
+          "column": 1,
+          "name": "Corrosive Spill",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 422,
+          "description": "After attacking from Stealth, you gain Assassin's Guile for 5 seconds, causing your Queen's Fang & Arachnid Assault to deal 40% more damage.",
+          "column": 2,
+          "name": "Assassin's Guile",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 163,
+          "description": "Your Hemorrhaging Strike bleed ticks 20% faster.",
+          "column": 0,
+          "name": "Bloodrush",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 112,
+          "description": "Each time you deal Poison Damage to an enemy you have a 10% chance to generate 10 Energy.",
+          "column": 1,
+          "name": "Venomous Delight",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 113,
+          "description": "Each Combo Point you spend causes you to generate 1 Energy.",
+          "column": 2,
+          "name": "Efficient Killer",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 122,
+          "description": "While Maiden of Death is active, your Hemorrhaging Strike applies its bleed to up to 4 additional nearby enemies.",
+          "column": 0,
+          "name": "Gushing Blood",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 121,
+          "description": "Each time your Skittering Blades deals damage you are granted Feed the Queen, causing the next Queen's Fang you or your shadowy clones perform to deal 10% more damage per stack of Feed the Queen.\n\nFeed the Queen stacks up to 6 times.",
+          "column": 1,
+          "name": "Feed the Queen",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 110,
+          "description": "For every 10 Energy you generate you gain 1 stack of Deadly Scheme. At 20 stacks it activates for 12 seconds, causing your next Queen's Fang or Arachnid Assault to have +100% Critical Strike chance.\n\nNote: Mara has 200 maximum Energy baseline.",
+          "column": 2,
+          "name": "Deadly Scheme",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 115,
+          "description": "Your Shadow Protection's duration is increased to 8 seconds and reduces magic damage you take by another 10% while active.",
+          "column": 0,
+          "name": "Veil of Shadows",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 442,
+          "description": "When you deal damage to enemies with 30% or less health, the damage bonus of Maiden of Death is increased to 40%.",
+          "column": 1,
+          "name": "Maiden's Doom",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 118,
+          "description": "You take 10% less magic damage.",
+          "column": 2,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 205,
+          "description": "Your Backstab, Widow's Bite, and auto attacks have a 12% chance to apply 1 stack of Hemotoxin to the target, causing it to take 20% Agility poison damage every 1.5 seconds over 9 seconds.\n\nUsing Hemorrhaging Strike on a target afflicted with Hemotoxin consumes 1 stack, instantly dealing 60% of Hemorrhaging Strike's bleed damage to the target and 48% of Hemorrhaging Strike's bleed damage to other nearby targets as poison damage.\n\nHemotoxin's area damage is reduced beyond 1 target.",
+          "column": 0,
+          "name": "Hemotoxin",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 586,
+          "description": "Each combo point you spend reduces the cooldown of your Maiden of Death ability by 0.6 seconds.",
+          "column": 1,
+          "name": "Sinner's Pride",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 443,
+          "description": "Your Queen's Fang and Arachnid's Assault abilities grant you 1 stack of Malevolence: Arachnid Assault or 1 stack of Malevolence: Queen's Fang respectively for 20 seconds.\n\nMalevolence increases the damage of the matching ability by 100%.\n\nEach Malevolence buff type stacks up to 2 times.",
+          "column": 2,
+          "name": "Malevolence",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 166,
+          "description": "Your Arachnid Assault deals 20% more damage against enemies that have your Hemorrhaging Strike bleed active.",
+          "column": 0,
+          "name": "Arachnid Onslaught",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 119,
+          "description": "You take 10% less Area of Effect damage.",
+          "column": 1,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 123,
+          "description": "Your Widow's Bite has +100% increased critical strike chance.",
+          "column": 2,
+          "name": "Puncture",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "meiko": {
+      "hero_name": "Meiko",
+      "id": 13,
+      "role": "tank",
+      "description": "After the fall of the Edosaka Barrier, Meiko was sent away by her mother to survive. She traveled the world learning to channel her turmoil into martial grace as a Twinsoul. She joins the Fellowship to continue her training and seek heroes strong enough to challenge the Demon King that reigns over her homeland.",
+      "resources": {
+        "earthfall": {
+          "max": 2,
+          "type": "stack"
+        },
+        "stormfall": {
+          "max": 2,
+          "type": "stack"
+        },
+        "technique": {
+          "type": "state"
+        }
+      },
+      "abilities": {
+        "Attack": {
+          "id": 1118,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "minimal_effect": true
+        },
+        "Cyclone": {
+          "id": 1125,
+          "tooltip": "Create a Cyclone of strong winds that instantly pulls in all enemies within its radius to you.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Double Palm Strike": {
+          "id": 1105,
+          "tooltip": "Strike target enemy with both palms, dealing physical damage. Grants Spirited Strikes for 30 seconds.\n\nSPIRITED STRIKES\n+20% Magic Damage Reduction\n+5% Parry\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Earth Fist": {
+          "id": 1100,
+          "tooltip": "Deals 564 - 689 physical damage to target enemy.\n\nGrants access to Fist Technique finishers.\n\nCombo Builder",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Earthfist Barrage": {
+          "id": 1112,
+          "tooltip": "Pummel your target with 5 quick punches, dealing 500 - 611 physical damage every 0.3 seconds, leading into a powerful uppercut for 1,738 - 2,125 physical damage.\n\nYou can move while channeling. Earthfist Barrage.\n\nEarthfist Barrage heals you for 100% of the damage it deals.\n\nAFFECTED BY EARTHFALL\nEarthfist Barrage deals +100% increased damage when it can consume a stack of Earthfall.\n\nCan be used during global cooldown",
+          "cast_time": "1.5s Channel",
+          "range": "5yd range"
+        },
+        "Fighting Techniques": {
+          "id": 1099,
+          "tooltip": "Grants access to Finishing Moves based on Combo Builders used:\n\nFinisher Techniques can be used during global cooldown\n\nPALM TECHNIQUES\nDouble Palm Strike\n• Grants +20% magic damage reduction & +5% Parry for 30 seconds.\nSpirited Vortex\n• Conjures a Vortex around you that provides +15% Dodge, deals damage to all nearby enemies over 30 seconds, and reduces their movement speed by 35% for 5 seconds.\n\nKICK TECHNIQUES\nRising Storm\n• Deals damage to the target and grants 2 Stormfall charges, increasing the damage of your next 2 Lashing Stormkicks by 100%.\nLashing Stormkick\n• Deals damage to the target and nearby enemies. Heals you for 100% of the damage it deals.\n\nFIST TECHNIQUES\nRising Earth\n• Deals damage to the target and grants 2 Earthfall charges, increasing the damage of your next 2 Earthfist Barrages by 100%.\nEarthfist Barrage\n• Pummels target enemy over 2 seconds and heals you for 100% of the damage it deals.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Gust": {
+          "id": 1123,
+          "tooltip": "Quickly travel forward a short distance.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Recharge",
+          "charges": 2
+        },
+        "Lashing Stormkick": {
+          "id": 1106,
+          "tooltip": "Perform a roundhouse kick, dealing 810 - 990 physical damage to your target and nearby enemies.\n\nLashing Stormkick heals you for 100% of the damage it deals.\n\nAFFECTED BY STORMFALL\nLashing Stormkick deals +100% increased damage when it can consume a stack of Stormfall.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Multi Hit": {
+          "id": 1117,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "minimal_effect": true
+        },
+        "Rising Earth": {
+          "id": 1104,
+          "tooltip": "Uppercut target enemy, dealing physical damage. Grants you 2 charges of Earthfall.\n\nEarthfall\nYour next Earthfist Barrage deals 100% increased damage.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Rising Storm": {
+          "id": 1103,
+          "tooltip": "Perform a powerful jump kick, dealing 793 - 970 physical damage to your target and nearby enemies. Grants you 2 charges of Stormfall.\n\nStormfall\nYour next Lashing Stormkick deals 100% increased damage.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Serenity": {
+          "id": 1119,
+          "tooltip": "Instantly heal yourself for 2,520 - 3,080.\n\nEach time you auto attack an enemy, your Serenity gains +40% increased healing, stacking up to 50 times.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "10.0s Cooldown"
+        },
+        "Shatter Earth": {
+          "id": 1115,
+          "tooltip": "Leap and slam the ground at a target location, dealing 3,906 - 4,774 physical damage to all enemies in the area and leaving an area of quaking earth for 6 seconds that deals 740 - 905 physical damage every 1 second to any enemy standing in the effect.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Spirit Palm": {
+          "id": 1101,
+          "tooltip": "Deals 564 - 689 physical damage to target enemy.\n\nGrants access to Palm Technique finishers.\n\nCombo Builder",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Spirited Vortex": {
+          "id": 1120,
+          "tooltip": "Meiko creates a vortex of winds around her, providing +15% Dodge Chance and dealing 380 - 465 physical damage every 2 seconds for 30 seconds to all nearby enemies.\n\nEnemies that take damage from Spirited Vortex deal 10% reduced damage and have 35% reduced movement speed for 5 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Stagger": {
+          "id": 1116,
+          "tooltip": "Interrupt the target's spellcasting and prevent it from casting for 4 seconds.\n\nMust interrupt a spell, or it will have no effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "12.0s Cooldown"
+        },
+        "Stone Shield": {
+          "id": 1121,
+          "tooltip": "Summon 3 protective stones around you that spin in a wide circle, dealing 707 - 864 physical damage 4 times to all nearby enemies.\n\nYour armor is increased by 20% for every 1 stone that is active on you, up to a maximum of 60% increased armor with 3 stones.\n\nWhile at least one stone is active, they soak 25% of all damage you take.\n\nEach stone has a health value (6,160) equal to 616% agility. Every 1% of Critical Strike, Haste, Expertise, and Spirit you have further increases the final amount by 2%.\n\nStone Shield gains cooldown acceleration equal to your Haste.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Stone Stomp": {
+          "id": 1107,
+          "tooltip": "Send a shockwave through the ground in front of you, dealing 957 - 1,170 physical damage to enemies in its wake and Stunning them for 3 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "120.0s Cooldown"
+        },
+        "Taunt": {
+          "id": 1095,
+          "tooltip": "Taunt the target, forcing it to attack you for 6 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "8.0s Cooldown"
+        },
+        "Twin Souls: Army of One": {
+          "id": 1110,
+          "tooltip": "You split your soul into the Sibling of Wind and the Sibling of Earth for 20 seconds. You deal 20% more damage for the duration.\n\nSIBLING OF EARTH (controlled)\nWhile Twin Souls: Army of One is active, the Sibling of Earth takes 40% reduced damage.\n\nSIBLING OF WIND\nThe Sibling of Wind swiftly teleports to, and strikes, nearby enemies up to 40 times dealing 343 - 420 physical damage with each strike.\n\nCan be used during global cooldown\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste for 20 seconds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Twin Souls: Bulwark": {
+          "id": 1082,
+          "tooltip": "Split your soul into the Sibling of Wind and the Sibling of Earth for up to 20 seconds. You are in control of the Sibling of Wind.\n\nSIBLING OF EARTH\nWhile active, the Sibling of Earth forces all enemies within a 1000 radius to attack it. The Sibling of Earth's Health (30,000) is equal to your maximum health, increased by 2% for every 1% Critical Strike, Haste, Expertise, and Spirit you have.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "180.0s Cooldown"
+        },
+        "Wind Kick": {
+          "id": 1102,
+          "tooltip": "Deals 352 - 431 physical damage to your target and other enemies near your target.\n\nGrants access to Kick Technique finishers.\n\nCombo Builder",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        }
+      },
+      "talents": [
+        {
+          "id": 90,
+          "description": "When you activate Stone Shield you take 20% reduced damage for 8 seconds.",
+          "column": 0,
+          "name": "Resonance of Earth",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 91,
+          "description": "Your Lashing Stormkick has a 50% chance to deal damage an additional time for 60% of the initial hit.",
+          "column": 1,
+          "name": "Perfect Storm",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 96,
+          "description": "Each hit with Earthfist Barrage adds 1 stack to your Serenity ability.\n\nSerenity now prevents your Stone Shield from losing health for 0.1 seconds per stack of Serenity consumed.",
+          "column": 2,
+          "name": "Earthwell",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 92,
+          "description": "Your Shatter Earth now also activates your Spirited Strikes and Spirited Vortex buffs.",
+          "column": 0,
+          "name": "Will of Stone",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 98,
+          "description": "Your Spirited Vortex deals 20% more damage.\n\nEach time you perform a finisher ability while Spirited Vortex is active it grants you +20% dodge chance, stacking up to 3 times.\n\nAll stacks of the bonus dodge are consumed upon successfully dodging an attack.",
+          "column": 1,
+          "name": "Harsh Winds",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 95,
+          "description": "Your Earth abilities deal 20% more damage.",
+          "column": 2,
+          "name": "Rumbling Stone",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 514,
+          "description": "Your Finishing Moves reduce the cooldown of your Stone Shield ability by 1 second.",
+          "column": 0,
+          "name": "Guardian's Fluidity",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 97,
+          "description": "Enemies hit by Spirited Vortex have 20% reduced attack speed for 5 seconds.",
+          "column": 1,
+          "name": "Debilitating Vortex",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 626,
+          "description": "When your Lashing Stormkick consumes a Stormfall, it adds 1 stack to your Serenity ability per target hit, up to a maximum of 5 stacks per Lashing Stormkick.",
+          "column": 2,
+          "name": "Whipping Apex",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 99,
+          "description": "Each time you cast Gust you release a burst of winds at your starting location, causing all enemies within 750 radius to have 50% reduced movement speed for 6 seconds.",
+          "column": 0,
+          "name": "Slipstream",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 100,
+          "description": "You take 10% less magic damage.",
+          "column": 1,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 93,
+          "description": "Your Lashing Stormkick has +20% increased critical strike chance.",
+          "column": 2,
+          "name": "Thundering Kicks",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 102,
+          "description": "Each time you consume Earthfall or Stormfall, you gain 1 stack of Warden of the Temple. At 3 stacks, your next Palm Finisher is enhanced.\n\nDouble Palm Strike: Deals 300% increased damage and grants 25 Serenity charges.\n\nSpirited Vortex: Deals 50% increased damage and its Dodge Bonus is increased to +30%.",
+          "column": 0,
+          "name": "Warden of the Temple",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 103,
+          "description": "Each cast of Shatter Earth reduces the cooldown of Twin Souls: Bulwark by 30%.",
+          "column": 1,
+          "name": "Earthbourne",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 104,
+          "description": "Your Double Palm Strike finisher applies Forbidden Technique to the target for 15 seconds.\n\nForbidden Technique accumulates 18% of all damage you deal to the target. Once it expires, is removed, or if the enemy dies while it is active - the accumulated amount explodes on the target and onto nearby enemies. You are healed for 100% of the damage dealt by Forbidden Technique.\n\nYou can only have one Forbidden Technique active at any time.",
+          "column": 2,
+          "name": "Forbidden Technique",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 174,
+          "description": "Your Serenity applies Peacefield on you, healing you for 30% of the initial heal's value over 9 seconds.",
+          "column": 0,
+          "name": "Peacefield",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 446,
+          "description": "Any time you gain health from your self healing abilities, 10% of the healing amount also replenishes your Stone Shield's health.",
+          "column": 1,
+          "name": "Stone Guard",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 107,
+          "description": "Your Finishers deal 10% more damage.",
+          "column": 2,
+          "name": "Conclusive Strikes",
+          "points_required": 1,
+          "row": 5
+        }
+      ],
+      "mechanics": {
+        "earthfall": {
+          "consumed_by": [
+            "Earthfist Barrage"
+          ]
+        },
+        "stormfall": {
+          "consumed_by": [
+            "Lashing Stormkick"
+          ]
+        }
+      }
+    },
+    "rime": {
+      "hero_name": "Rime",
+      "id": 17,
+      "role": "dps",
+      "description": "The last of her tribe, Rime lived in solitude until the rise of new evils forced her from her hermitage. The Harbinger enacts the will of the patron spirit of winter. Rime's power is a cursed gift she uses to cleanse corruption and bring quiet peace to those already fated to die.",
+      "resources": {
+        "winter_orbs": {
+          "max": 5,
+          "type": "stack"
+        }
+      },
+      "abilities": {
+        "Brain Freeze": {
+          "id": 1019,
+          "tooltip": "Interrupt the target's spellcasting and prevent it from casting for 4 seconds.\n\nMust interrupt a spell, or it will have no effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "20.0s Cooldown"
+        },
+        "Bursting Ice": {
+          "id": 1031,
+          "tooltip": "Conjures an icy crystal inside a target that pulses frost damage, dealing 520 - 635 every 0.5 seconds for 3 seconds to the target and nearby enemies.\n\nGenerates 1 Anima each time it pulses.\n\nANIMA\nYour Anima is shown as a bar beneath your character. For every 9 Anima you generate, you gain 1 Winter Orb, used to cast your powerful spender abilities.",
+          "cast_time": "2.0s Cast",
+          "range": "30yd range",
+          "cooldown": "10.0s Cooldown",
+          "resource_generation": [
+            {
+              "amount": 1,
+              "resource": "anima_each_time_it_pulses",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Cold Snap": {
+          "id": 1020,
+          "tooltip": "Assault the target with extreme cold, dealing \\1 physical damage\\2\n\nCold Snap gains cooldown acceleration equal to your Haste.\n\nGenerates 1 Winter Orb.\n\nWINTER ORBS\nWinter Orbs are required to cast your powerful spender abilities; Glacial Blast, Ice Comet, and Dance of Swallows.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "12.0s Recharge",
+          "charges": 2,
+          "resource_generation": [
+            {
+              "amount": 1,
+              "resource": "winter_orb",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Flight of the Navir": {
+          "id": 1009,
+          "tooltip": "Summon 5 Frost Swallows to circle above Rime for 20 seconds. Your Cold Snap and Freezing Torrent command the frost swallows to swoop down on enemies, each dealing 612 - 748 damage to their target.\n\n\"She needed only whisper, and the Navir appeared.\"",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Freezing Torrent": {
+          "id": 1027,
+          "tooltip": "Flay your target with a beam of frost energy, dealing 1,405 - 1,718 damage every 0.4 seconds for 2 seconds while channeling.\n\nGenerates 1 Anima per tick.\n\nANIMA\nYour Anima is shown as a bar beneath your character. For every 9 Anima you generate, you gain 1 Winter Orb, used to cast your powerful spender abilities.",
+          "cast_time": "2.0s Channel",
+          "range": "30yd range",
+          "cooldown": "15.0s Cooldown",
+          "resource_generation": [
+            {
+              "amount": 1,
+              "resource": "anima",
+              "trigger": "per_tick"
+            }
+          ]
+        },
+        "Frigid Winds": {
+          "id": 1021,
+          "tooltip": "Blast enemies in front of you with arctic winds, Knocking Back enemies and Slowing them by 50% for 12 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Frost Bolt": {
+          "id": 1029,
+          "tooltip": "Hurl a bolt of frost magic at target enemy, dealing \\1 physical damage\\2\n\nGenerates 1 Anima.\n\nANIMA\nYour Anima is shown as a bar beneath your character. For every 9 Anima you generate, you gain 1 Winter Orb, used to cast your powerful spender abilities.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_generation": [
+            {
+              "amount": 1,
+              "resource": "anima",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Frost Swallows": {
+          "id": 1033,
+          "tooltip": "Rime commands Frost Swallows to attack her target.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Frost Ward": {
+          "id": 1015,
+          "tooltip": "You take 40% reduced damage for 4 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown"
+        },
+        "Frost Ward (Tundra Guard)": {
+          "id": 1011,
+          "tooltip": "Your Frost Ward duration is increased by 2 seconds and while it is active, you heal for 50% of all damage you deal.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Glacial Blast": {
+          "id": 1028,
+          "tooltip": "2 Winter Orbs\n\nHurl a mass of ice at target enemy, dealing \\1 physical damage\\2",
+          "cast_time": "2.0s Cast",
+          "range": "30yd range"
+        },
+        "Ice Blitz": {
+          "id": 1032,
+          "tooltip": "You enter a state of focused casting for 20 seconds, causing you to deal 20% more damage for the duration.\n\nCan be used during global cooldown and while casting",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "120.0s Cooldown"
+        },
+        "Ice Comet": {
+          "id": 1018,
+          "tooltip": "2 Winter Orbs\n\nUnleash a large Ice Comet from above target enemy to crash down on them, dealing 4,261 - 5,208 damage to all enemies caught in the impact radius.",
+          "cast_time": "Instant",
+          "range": "30yd range"
+        },
+        "Ice Dash": {
+          "id": 1024,
+          "tooltip": "Quickly travel forward a short distance.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "25.0s Recharge",
+          "charges": 2
+        },
+        "Talon's Edict": {
+          "id": 1555,
+          "tooltip": "Your Cold Snap critical strikes conjure 3 Frost Swalllows to instantly attack your enemies.\n\nAdditionally, your Cold Snap and Freezing Torrent damage has a 15% chance to conjure 1 Frost Swalllow.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Winter's Blessing": {
+          "id": 1026,
+          "tooltip": "Your Spirit is increased by 20% for 20 seconds and 30% of all damage you deal is replicated as healing divided equally between all allies.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Wrath of Winter": {
+          "id": 1023,
+          "tooltip": "Invoke the spirits of the frozen tundra for 20 seconds, granting you 1 Winter Orb every 4 seconds. You deal +20% increased damage and your Glacial Blast ability is instant cast while Wrath of Winter is active.\n\nWINTER ORBS\nWinter Orbs are required to cast your powerful spender abilities; Glacial Blast and Ice Comet.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste for 20 seconds.",
+          "cast_time": "1.5s Cast",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        }
+      },
+      "talents": [
+        {
+          "id": 43,
+          "description": "Each tick of Freezing Torrent reduces the cooldown of Bursting Ice by 0.3 seconds.\n\nEach time you cast Cold Snap the cooldown of Freezing Torrent is reduced by 1.5 seconds.",
+          "column": 0,
+          "name": "Chilling Finesse",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 186,
+          "description": "While Bursting Ice is active on an enemy you gain Winter's Embrace, causing you to deal 20% more damage.\n\nWinter's Embrace does not affect Bursting Ice.",
+          "column": 1,
+          "name": "Winter's Embrace",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 38,
+          "description": "Your Cold Snap ability grants you 1 stack of Glacial Assault. Once you have 4 stacks of Glacial Assault, your next Glacial Blast is instant cast, deals 40% more damage and has no cost.\n\nGlacial Assault causes your Glacial Blast to explode on impact, dealing 10% of the initial damage to nearby enemies.",
+          "column": 2,
+          "name": "Glacial Assault",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 193,
+          "description": "When your Frost Bolt deals damage to an enemy, it triggers a single pulse of Bursting Ice and generates 2 additional Anima.",
+          "column": 0,
+          "name": "Burstbolter",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 527,
+          "description": "Your Freezing Torrent duration is increased by 0.8 seconds.",
+          "column": 1,
+          "name": "Supreme Torrent",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 189,
+          "description": "Your Flight of the Navir ability grants 2 stacks of Navir's Keeper.\n\nNavir's Keeper causes your next Cold Snap to not require nor cost any charge.",
+          "column": 2,
+          "name": "Navir's Keeper",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 44,
+          "description": "Your Cold Snap grants you Icy Flow for 8 seconds, reducing the cast time of your next Glacial Blast by 0.5 seconds or reducing the impact delay of your next Ice Comet by 0.5 seconds.\n\nBoth abilities gain +30% increased critical strike chance when consuming a stack of Icy Flow.\n\nYou can have up to 2 stacks of Icy Flow.",
+          "column": 0,
+          "name": "Icy Flow",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 48,
+          "description": "Your Ice Comet has a 15% chance to strike twice, and a 7% chance to strike three times.",
+          "column": 1,
+          "name": "Avalanche",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 36,
+          "description": "Each hit of Freezing Torrent infuses the target with Coalescing Frost for 3 seconds. Once it expires, the afflicted enemy releases a pulse of frost damage in an area around them, dealing 52% Intellect damage for each stack of Coalescing Frost that was infused.\n\nFreezing Torrent critical strikes have a 50% chance to apply 2 stacks of Coalescing Frost.",
+          "column": 2,
+          "name": "Coalescing Frost",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 42,
+          "description": "Your Frost Ward duration is increased to 8 seconds, and while it is active you heal for 35% of all damage you deal.",
+          "column": 0,
+          "name": "Tundra Guard",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 190,
+          "description": "Your Glacial Blast deals 40% more damage but its cast time is increased by 0.5 seconds.",
+          "column": 1,
+          "name": "Greater Glacial Blast",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 46,
+          "description": "You take 10% reduced magic damage.",
+          "column": 2,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 192,
+          "description": "For each Anima you generate while your Ice Blitz is active, you conjure 1 Frost Swallow to attack your target.\n\nThe duration of Ice Blitz is extended by 0.2 seconds each time a Frost Swallow hits an enemy.",
+          "column": 0,
+          "name": "Cascading Blitz",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 191,
+          "description": "Each time you generate Winter Orbs, you have a 17% chance to gain Frostweaver's Wrath for 12 seconds, causing the next Glacial Blast or Ice Comet that deals damage to have 100% additional critical strike chance.\n\nGRIEVOUS CRITICAL STRIKE\nAny critical strike chance you have beyond 100% causes a grievous critical strike. Grievous critical strikes increase the base damage of the hit by an amount equal to the overflowing critical strike chance.",
+          "column": 1,
+          "name": "Frostweaver's Wrath",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 195,
+          "description": "Each time you cast an ability you have a chance to gain Soulfrost Torrent for 18 seconds, causing your next Freezing Torrent to have 40% increased tick rate and +100% increased critical strike chance. (1.5 PPM)\n\nGRIEVOUS CRITICAL STRIKE\nAny critical strike chance you have beyond 100% causes a grievous critical strike. Grievous critical strikes increase the base damage of the hit by an amount equal to the overflowing critical strike chance.",
+          "column": 2,
+          "name": "Soulfrost Torrent",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 51,
+          "description": "The power of your critical strikes is increased by 10%.",
+          "column": 0,
+          "name": "Biting Cold",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 45,
+          "description": "You take 10% reduced area of effect damage.",
+          "column": 1,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 49,
+          "description": "The cooldown of Ice Blitz, Flight of the Navir & Winter's Blessing is reduced by 0.3 seconds for each Winter's Orb you spend.",
+          "column": 2,
+          "name": "Wisdom of the North",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "sylvie": {
+      "hero_name": "Sylvie",
+      "id": 14,
+      "role": "healer",
+      "description": "A changeling abandoned as a child, Sylvie was raised by the creatures of the Wyrdwoods and taught the language of flora and fauna. Outcast from civilization, she joins the Fellowship in search of kinship and a home she has never known.",
+      "resources": {
+        "flutterflies": {
+          "type": "stack"
+        }
+      },
+      "abilities": {
+        "Cure Ailment": {
+          "id": 1054,
+          "tooltip": "Remove all Harmful Magic Effects from target ally.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "6.0s Cooldown",
+          "resource_cost": "82 Mana"
+        },
+        "Enfeebling Rootsap": {
+          "id": 1047,
+          "tooltip": "Command one of your Prickly Vines to Enfeeble target enemy, reducing all damage that enemy deals by 20% for 10 seconds.\n\nCan be used during global cooldown\n\nThe Prickly Vine withers upon completing it's cast of Enfeebling Rootsap.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "45.0s Cooldown",
+          "resource_cost": "77 Mana"
+        },
+        "Fluttercall: Embrace": {
+          "id": 1080,
+          "tooltip": "Recall your Blue Flutterfly to you.\n\nWhile the Blue Flutterfly is on you, Your Flutterfly Healing on all allies is increased by 50% and all your abilities have 20% reduced mana cost.\n\nWhile your Blue Flutterfly is attached to an ally, that player receives 100% increased healing from your Flutterfly Healing effects.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Fluttercall: Heal": {
+          "id": 1060,
+          "tooltip": "Assign one of your Pink Flutterflies to an ally, healing them for 1,485 - 1,815 every 3 seconds until it is called away.\n\nAll healing done by Fluttercall: Heal counts as Flutterfly Healing.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_cost": "49 Mana"
+        },
+        "Fluttercall: Jubilee": {
+          "id": 1055,
+          "tooltip": "Call upon Dream Flutterflies to protect up to 4 players by evenly distributing all health between them every 1.5 seconds over 12 seconds.\n\nUpon arriving, the Dream Flutterflies cause 6 Prickly Vines to spontaneously spawn near you.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste and +600% Mana Recovery for 20 seconds.",
+          "cast_time": "1.5s Cast",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Fluttercall: Protect": {
+          "id": 1079,
+          "tooltip": "Send your Blue Flutterfly to protect target ally.\n\nWhile your Blue Flutterfly is attached to an ally, that player receives 100% increased healing from your Flutterfly Healing effects.\n\nWhile the Blue Flutterfly is on you, Your Flutterfly Healing on all allies is increased by 50% and all your abilities have 20% reduced mana cost.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "resource_cost": "18 Mana"
+        },
+        "Fluttercall: Restore Life": {
+          "id": 1061,
+          "tooltip": "Beckon two Pink Flutterflies to dance around target ally. After 2 seconds, the target is instantInstantly healed for 6,400 - 7,823 plus an additional 783 - 957 every 1.5 seconds for 15 seconds.\n\nAll healing done by Fluttercall: Restore Life counts as Flutterfly Healing.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "resource_cost": "71 Mana"
+        },
+        "Heart Bloom": {
+          "id": 1075,
+          "tooltip": "Conjure a Heart Bloom at your side that stores 7.5% of all FlutterfInstantly healing you do inside it.\n\nEvery 2 seconds, the Heart Bloom releases a pulse, healing all allies within 4000 radius for an amount equal to the healing it has stored. Lasts 16 seconds.\n\nHeart Bloom spawns 3 Boomshrooms when it withers.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "45.0s Recharge",
+          "resource_cost": "128 Mana"
+        },
+        "Hidden Trail": {
+          "id": 1071,
+          "tooltip": "Your movement speed is increased by 50% for 6 seconds.\n\nDemure\nUpon activating Hidden Trail your threat is reduced by 50% with all enemies.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown",
+          "resource_cost": "18 Mana"
+        },
+        "Ironleaf Ward": {
+          "id": 116,
+          "tooltip": "Target ally takes 20% reduced damage for 12 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "60.0s Cooldown",
+          "resource_cost": "63 Mana"
+        },
+        "Life Petal": {
+          "id": 1072,
+          "tooltip": "A Life Petal sprouts up near you, healing one ally for 7,722 - 9,438 every 2 seconds for 14 seconds, preferring the ally with the lowest health.\n\nLife Petal's healing wanes over time, healing for less the longer it has been active.\n\nLife Petal gains cooldown acceleration equal to your Haste.\n\nLife Petal spawns 2 Boomshrooms when it withers.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Recharge",
+          "charges": 2,
+          "resource_cost": "79 Mana"
+        },
+        "Nettlebolt": {
+          "id": 1076,
+          "tooltip": "Cast a bolt of nettles at target enemy, dealing 1,836 - 2,244 damage to them.\n\nNettlebolt replenishes the Mana Cost it spends once it deals damage to an enemy.\n\nPetal Germination\nThe cooldown of your Life Petal is reduced by 1.5 seconds each time you deal damage with Nettlebolt and 3 seconds if it critically strikes.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_cost": "4 Mana"
+        },
+        "Prickly Vine": {
+          "id": 1057,
+          "tooltip": "Summon a Prickly Vine for 27 seconds to continuously fling thorns at target enemy, dealing 621 - 759 magic damage every 3 seconds.\n\nFor each Prickly Vine you have active, all Flutterfly Healing is increased by 3%.\n\nEach Prickly Vine spawns 1 Boomshroom when it withers.",
+          "cast_time": "Instant",
+          "range": "40yd range",
+          "cooldown": "9.0s Cooldown",
+          "resource_cost": "18 Mana"
+        },
+        "Safe Haven": {
+          "id": 1059,
+          "tooltip": "Place a Safe Haven in target location. For the next 15 seconds, all allies standing within the radius have 40% increased healing taken.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "120.0s Cooldown",
+          "resource_cost": "117 Mana"
+        },
+        "Shroomsplosion": {
+          "id": 1073,
+          "tooltip": "Command all mature Boomshrooms to attack causing them to leap at target enemy and explode, dealing 1,957 - 2,392 magic damage to the target and nearby enemies.\n\nBoomshrooms\nEach time one of your plants expire, budding Boomshrooms start growing in that location. After 3 seconds, the Boomshroom has reached full maturity and is ready to be called into battle.",
+          "cast_time": "Instant",
+          "range": "30yd range"
+        },
+        "Unyielding Bloom": {
+          "id": 1500,
+          "tooltip": "75% of any overhealing done to a player by your Heartbloom is applied as an Absorb to that player for up to 15 seconds.\n\nThe Absorb generated by Unyielding Bloom cannot exceed a value of 1232% Intellect.",
+          "cast_time": "Instant",
+          "range": "Self"
+        }
+      },
+      "talents": [
+        {
+          "id": 176,
+          "description": "Each time you deal damage with Nettlebolt, your Life Petal triggers an additional tick of its healing.",
+          "column": 0,
+          "name": "Nettle to the Petal",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 20,
+          "description": "Hold down Fluttercall: Heal for 2 seconds to overcharge it, causing the ability to be cast on up to 4 allies within 4000 range in one cast. The mana cost is increased by 100% when cast in this way.\n\nOvercharged Abilities\nHold down the relevant ability button until a cast bar is displayed. Once the cast has completed, the overcharged version of the ability will trigger.",
+          "column": 1,
+          "name": "Synchronized Fluttering",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 170,
+          "description": "The initial heal of your Fluttercall: Restore Life has +50% increased critical strike chance.",
+          "column": 2,
+          "name": "Verdant Restoration",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 24,
+          "description": "Each tick of Flutterfly Healing has a chance to make your next Nettlebolt instant cast and have +400% critical strike chance.\n\n(2.0 PPM)\n\nGRIEVOUS CRITICAL STRIKE\nAny critical strike chance you have beyond 100% causes a grievous critical strike. Grievous critical strikes increase the base damage of the hit by an amount equal to the overflowing critical strike chance.",
+          "column": 0,
+          "name": "Sprouting Nettles",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 198,
+          "description": "Each time your Nettlebolt deals damage, you replenish 1% mana.",
+          "column": 1,
+          "name": "Natural Knowledge",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 172,
+          "description": "The duration of your Fluttercall: Restore Life is increased by 9 seconds.",
+          "column": 2,
+          "name": "Trailing Restoration",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 21,
+          "description": "Your Prickly Vines deal 12% more damage for each player that has a Pink Flutterfly.",
+          "column": 0,
+          "name": "Symbiosis",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 22,
+          "description": "Your healing is increased by 25% on players with 30% or less health.",
+          "column": 1,
+          "name": "Will of Nature",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 196,
+          "description": "Your Enfeebling Rootsap causes the target and all enemies within a 700 radius of the target to have 20% reduced attack speed and 50% reduced movement speed while active.",
+          "column": 2,
+          "name": "Rowdy Rootsap",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 197,
+          "description": "The cooldown of your Safe Haven is reduced each time one of your plants wither.\n\nPrickly Vine - 1 second\nLife Petal - 2 seconds\nHeart Bloom - 3 seconds",
+          "column": 0,
+          "name": "Nurtured Haven",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 28,
+          "description": "You take 10% less magic damage.",
+          "column": 1,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 26,
+          "description": "While your Blue Flutterfly is following you, you take 5% reduced damage.\n\nWhile your Blue Flutterfly is following another player, they take 5% reduced damage.",
+          "column": 2,
+          "name": "Bluey's Gambit",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 173,
+          "description": "Your Ironleaf Ward and Safe Haven abilities shield players for 15 seconds, absorbing up to 3410% intellect damage.\n\nDamage dealt to the shield is reduced by 20%.",
+          "column": 0,
+          "name": "Natural Protector",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 23,
+          "description": "Your Fluttercall: Heal ticks 100% faster for the first 12 seconds each time it begins healing a player.",
+          "column": 1,
+          "name": "Flutterswift",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 31,
+          "description": "Your Heart Bloom has 2 charges but only accumulates 5% of all Flutterfly Healing.\n\nHeart Bloom gains cooldown acceleration equal to your Haste.",
+          "column": 2,
+          "name": "Flower Power",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 25,
+          "description": "You take 20% reduced damage while Hidden Trail is active.",
+          "column": 0,
+          "name": "Elusive Wildling",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 29,
+          "description": "You take 10% less Area of effect damage.",
+          "column": 1,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 32,
+          "description": "Your Shroomsplosion ability can now target allies, sending up to 5 Boomshrooms to detonate on them, instantInstantly healing them for 308% Intellect each.\n\nWhen targeting allies in this way, the Boomshroom still deals its normal damage to nearby enemies.",
+          "column": 2,
+          "name": "Bloomin' Boomshrooms",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "tariq": {
+      "hero_name": "Tariq",
+      "id": 10,
+      "role": "dps",
+      "description": "Exiled from the Goremdal Mountains, Tariq honors his people by hunting monsters and preserving their traditions. Strong of hand and stronger of heart, he joins the Fellowship to uphold the legacy of his clan and find new family forged in honor.",
+      "resources": {
+        "fury": {
+          "type": "pool"
+        }
+      },
+      "abilities": {
+        "Attack": {
+          "id": 1227,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "minimal_effect": true
+        },
+        "Avatar of War": {},
+        "Battle Frenzy": {},
+        "Bloodlust": {},
+        "Chain Lightning": {
+          "id": 1237,
+          "tooltip": "Conjure an arc of lightning onto target enemy that chains between you and other enemies until it has dealt damage a total of 6 times. Each hit of Chain Lightning deals 1,323 - 1,617 lightning damage.\n\nChain Lightning does not deal damage to you.\n\nThunder Call\nYou can only cast Chain Lightning while Thunder Call is active.\n\nGenerates 1.5 Fury each time it deals damage plus an amount based on the total damage it dealt",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "8.0s Cooldown",
+          "resource_generation": [
+            {
+              "amount": 1.5,
+              "resource": "fury_each_time_it_deals_damage_plus_an_amount_based_on_the_total_damage_it_dealt",
+              "trigger": "per_tick"
+            }
+          ]
+        },
+        "Crushing Blow": {},
+        "Culling Strike": {
+          "id": 1228,
+          "tooltip": "Instantly deal 2,772 - 3,388 physical damage to target enemy. Culling Strike spends up to 20 Fury, increasing the damage it deals by up to 400%. The more Fury it consumes, the higher the damage it deals.\n\nCulling Strike has no effect on the Swing Timer.\n\nExecution\nCan only be used against enemies that have 30% or less health.",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "5.0s Cooldown"
+        },
+        "Executioner's Strike": {},
+        "Face Breaker": {
+          "id": 1219,
+          "tooltip": "Instantly attack target enemy dealing 935 - 1,144 physical damage.\n\nFace Breaker resets the Swing Timer.\n\nFlash of Anger\nWhenever one of your attacks Misses or is Dodged by an enemy, you gain Flash of Anger, causing your next Face Breaker to not trigger it's cooldown, not reset the Swing Timer and deal +400% increased damage.\n\nGenerates 6 Fury plus an amount based on the total damage it dealt\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "9.0s Cooldown",
+          "resource_generation": [
+            {
+              "amount": 6,
+              "resource": "fury_plus_an_amount_based_on_the_total_damage_it_dealt",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Focused Wrath": {
+          "id": 1233,
+          "tooltip": "Your next two casts of Skull Crusher or Hammer Storm cost 50% less Fury and deal 40% more damage.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "90.0s Cooldown"
+        },
+        "Fury Slash": {},
+        "Hammer Storm": {
+          "id": 1242,
+          "tooltip": "25 Rage\n\nSpin with your Hammer up to 4 times, dealing 994 - 1,215 physical damage to all nearby enemies every 0.7 seconds.\n\nHammer Storm has an initial cost of 26 Fury, and an additional 8 Fury every 0.7 seconds until you have spent a maximum of 50 Fury per use.\n\nHammer Storm resets the Swing Timer.\n\nThunder Call\nHammer Storm causes lightning to strike you as you spin, shocking enemies for an additional 347 - 425 lightning damage each time they are hit.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Heavy Strike": {
+          "id": 1239,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Intimidate": {
+          "id": 1241,
+          "tooltip": "Instantly Fear up to 8 enemies near you for 12 seconds.\n\nIf an enemy afflicted by Fear takes damage equal to 30,000, they will break out of the effect. (Strength scaled)\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "120.0s Cooldown"
+        },
+        "Iron Resolve": {},
+        "Leap Smash": {
+          "id": 1225,
+          "tooltip": "Instantly Leap to target area and smash the ground, dealing 3,591 - 4,389 physical damage to all nearby enemies.\n\nGenerates 25 Fury\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "20.0s Cooldown",
+          "resource_generation": [
+            {
+              "amount": 25,
+              "resource": "fury",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Pummel": {
+          "id": 1226,
+          "tooltip": "Instantly interrupt target enemy's spell cast, and silence them for 4 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "16.0s Cooldown"
+        },
+        "Raging Charge": {},
+        "Raging Tempest": {
+          "id": 1231,
+          "tooltip": "Instantly Leap to target area and smash the ground, dealing 9,054 - 11,066 lightning damage to all nearby enemies.You also gain an Enhanced Thunder Call for 20 seconds that causes you to release Raging Currents at enemies over time.\n\nRaging Currents\nStrike a random nearby enemy every 1 second with lightning, dealing 1,386 - 1,694 lightning damage with each strike. Each time Raging Currents hits an enemy your Expertise is increased by 1%, stacking up to 20 times.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste for 20 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Relentless Assault": {},
+        "Savage Leap": {
+          "range": "25yd"
+        },
+        "Skull Crusher": {
+          "id": 1229,
+          "tooltip": "50 Rage\n\nInstantly deal 7,362 - 8,998 physical damage to target enemy.\n\nSkull Crusher resets the Swing Timer.\n\nThunder Call\nSkull Crusher beckons a thunder bolt to strike the target from above, dealing 2,576 - 3,149 lightning damage.",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Splintered Bone": {
+          "id": 1543,
+          "tooltip": "Face Breaker critical strikes deal an additional 300% of the damage it dealt over 24 seconds to the target.",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Taunt": {
+          "id": 1214,
+          "tooltip": "Taunt target enemy, forcing it to attack you for 6 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "40yd range",
+          "cooldown": "15.0s Cooldown"
+        },
+        "Thunder Call": {
+          "id": 1235,
+          "tooltip": "Call on thunder to charge your hammer with immense power, enhancing your abilities for 20 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "45.0s Cooldown"
+        },
+        "Unbreakable Will": {
+          "id": 1218,
+          "tooltip": "You take 40% reduced damage for 4 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown"
+        },
+        "War Cry": {},
+        "Whirling Blades": {},
+        "Wild Swing": {
+          "id": 1234,
+          "tooltip": "Swing your hammer in a wide arc toward target enemy dealing 1,170 - 1,430 physical damage to it and any nearby enemies.\n\nRecklessness\n- Enemies have an increased chance to Dodge Wild Swing.\n- Wild Swing cannot critically strike.\n- The damage of Wild Swing is increased by an amount equal to your critical strike chance percentage.\n\nGenerates 3 Fury plus an amount based on the total damage it dealt",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "resource_generation": [
+            {
+              "amount": 3,
+              "resource": "fury_plus_an_amount_based_on_the_total_damage_it_dealt",
+              "trigger": "on_cast"
+            }
+          ]
+        }
+      },
+      "talents": [
+        {
+          "id": 72,
+          "description": "When Face Breaker deals critical strike damage, 30% of the damage dealt is also dealt to enemies near your target, reduced beyond 5 targets.\n\nFace Breaker's critical strike chance is increased by +50%.",
+          "column": 0,
+          "name": "Left Hand Path",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 73,
+          "description": "Your Attack Speed is increased by 50%.",
+          "column": 1,
+          "name": "Concatenation",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 74,
+          "description": "Your Heavy Strike has a 10% chance to cast a free Chain Lightning at the target.",
+          "column": 2,
+          "name": "Blood & Thunder",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 76,
+          "description": "You generate 2 Fury every 1 second and your movement speed is increased by 20%.\n\nYou no longer lose Fury while out of combat.",
+          "column": 0,
+          "name": "Bloodline",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 75,
+          "description": "Your Skull Crusher has a 30% chance to have +100% increased critical strike chance.\n\nGRIEVOUS CRITICAL STRIKE\nAny critical strike chance you have beyond 100% causes a grievous critical strike. Grievous critical strikes increase the base damage of the hit by an amount equal to the overflowing critical strike chance.",
+          "column": 1,
+          "name": "Them Bones",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 441,
+          "description": "When your Leap Smash ability does not hit an enemy, its cooldown is reduced by 14 seconds.\n\nYour Leap Smash has +20% increased critical strike chance.\n\nYou now only generate Fury with Leap Smash when it deals damage to an enemy.",
+          "column": 2,
+          "name": "High Road",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 87,
+          "description": "Your Thunder Call generates 60 Fury over its duration and grants you +5% Haste while it is active.",
+          "column": 0,
+          "name": "Ride the Lightning",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 84,
+          "description": "Your Hammer Storm now spins 3 times per use for the same Fury cost, but each consecutive spin deals 35% more damage.",
+          "column": 1,
+          "name": "Kill 'Em All",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 89,
+          "description": "Your Chain Lightning bounces 2 additional times.",
+          "column": 2,
+          "name": "Thunderstruck",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 78,
+          "description": "While Thunder Call is active you take 10% reduced damage and you passively restore health equal to 5% of any damage you deal for the duration.",
+          "column": 0,
+          "name": "Pneuma",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 79,
+          "description": "Each time you use Heavy Strike you gain 1 stack of Far Beyond Driven for 20 seconds, increasing your Spirit by +2%.\n\nFar Beyond Driven stacks up to 5 times.",
+          "column": 1,
+          "name": "Far Beyond Driven",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 82,
+          "description": "You take 10% reduced magic damage.",
+          "column": 2,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 80,
+          "description": "When your Leap Smash ability deals damage, you are granted 1 charge of Focused Wrath.",
+          "column": 0,
+          "name": "Mouth for War",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 85,
+          "description": "Your Skull Crusher has a chance to make your next Hammer Storm deal +250% increased damage.\n\nYour Hammer Storm has a chance to make your next Skull Crusher deal +250% increased damage.\n\n(3.2 PPM)",
+          "column": 1,
+          "name": "Schism",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 86,
+          "description": "Wild Swing, Face Breaker, Leap Smash & Chain Lightning each grant you 1 stack of Square Hammer, up to 5 stacks.\n\nYour next Heavy Strike consumes all stacks of Square Hammer and deals 5% more damage per stack consumed. Each stack of Square Hammer that is consumed grants you a benefit.\n\nWhile Thunder Call is active, you gain 1 stack of Charged Up for every 1 Square Hammer you consume. Once you have 5 stacks of Charged Up your next Chain Lightning deals 175% more damage.\n\nOutside of Thunder Call, each stack of Square Hammer consumed grants you 0.3 seconds cooldown reduction on Thunder Call.",
+          "column": 2,
+          "name": "Square Hammer",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 88,
+          "description": "Your Critical Strike Power is increased by 10%.",
+          "column": 0,
+          "name": "Spit It Out",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 81,
+          "description": "You take 10% less damage from Area of Effect attacks.",
+          "column": 1,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 77,
+          "description": "Your Lightning damage has +20% increased critical strike chance.",
+          "column": 2,
+          "name": "Crack the Sky",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "vigour": {
+      "hero_name": "Vigour",
+      "id": 20,
+      "role": "healer",
+      "description": "A dwarf of legend and the first Lightshaper to leave the mountain kingdoms. Vigour has spent centuries traveling the world, mending wounds, banishing shadow, and gathering champions to his cause. He is the guiding light that unites the disparate heroes of the Fellowship.",
+      "resources": {
+        "runes": {
+          "type": "stack"
+        }
+      },
+      "abilities": {
+        "Avatar of Light": {
+          "id": 1000,
+          "tooltip": "Instantly heal all allies within a large radius of you for 8,820 - 10,780 and enter an enlightened state for 9 sec, enhancing your abilities.\n\nRadiant Blast\nDeals 50% increased damage and has no Cooldown.\n\nHeal\nCosts 50% less Mana and is Instant Cast.\n\nCircle of Light\nCosts 50% less Mana and has no Cooldown.\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste and +600% Mana Recovery for 20 seconds.",
+          "cast_time": "1.5s Cast",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Beacon of Hope": {},
+        "Blessed Surge": {},
+        "Circle of Light": {
+          "id": 110,
+          "tooltip": "Place a Circle of Light on the ground, instantInstantly healing all allies within its radius for 11,466 - 14,014.\n\nVigour calls upon the power of light to create a circle of divine healing on the ground. Allies within its boundaries are restored in a sudden flash, as the light pours into them, mending their wounds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "15.0s Cooldown",
+          "resource_cost": "148 Mana"
+        },
+        "Dawnbreaker Orb": {
+          "id": 992,
+          "tooltip": "2 Radiant Runes\nConjure an orb of light that slowly travels forward, healing all allies it touches for 4,977 - 6,083 and damaging enemies for 3,207 - 3,920. The power of Dawnbreaker Orb's damage and healing is affected by the target's maximum health. The higher maximum health the target has, the more damage or healing it does.\n\nEach ally and enemy touched by Dawnbreaker Orb generates 5% of a Radiant Rune.\n\nVigour conjures an orb of intricate runes, humming with radiant power. The orb shines brilliantly as it slowly drifts forward, burning all darkness from its path and bolstering the lifeforce of Vigour's allies.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "10.0s Cooldown"
+        },
+        "Dawnflare": {
+          "id": 1004,
+          "tooltip": "Deals 2,284 - 2,791 magic damage to target enemy.\n\nEach cast of Dawnflare generates 20% of a Radiant Rune.\n\nVigour can call upon the light to unleash a flare of divine light from above. This flash of radiant energy strikes the enemy with a sharp but controlled force.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_cost": "1 Mana"
+        },
+        "Divine Renewal": {},
+        "Flash Heal": {},
+        "Greater Heal": {
+          "id": 112,
+          "tooltip": "Heal target ally for 24,786 - 30,294.\n\nVigour opens his sacred tome, drawing forth radiant power inscribed within its pages. With a solemn gesture, he calls forth a burst of healing energy to mend even the deepest wounds.",
+          "cast_time": "2.0s Cast",
+          "range": "30yd range",
+          "resource_cost": "102 Mana"
+        },
+        "Healing Light": {},
+        "Levitate": {
+          "id": 1003,
+          "tooltip": "Your movement speed is increased by 70% for 4 seconds and you take 40% reduced Area of Effect damage for the duration.\n\nCan be used during global cooldown and while casting or channeling.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Recharge",
+          "charges": 2,
+          "resource_cost": "18 Mana"
+        },
+        "Light's Grace": {},
+        "Lightshaper's Ward": {
+          "id": 111,
+          "tooltip": "Target ally takes 20% reduced damage for 12 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "60.0s Cooldown",
+          "resource_cost": "63 Mana"
+        },
+        "Luminous Barrier": {
+          "id": 996,
+          "tooltip": "1 Radiant Runes\nApply a shield to target ally that absorbs up to 27,120 physical damage. Luminous Barrier lasts for 8 seconds.\n\nLightshaper's Mastery\nAll Absorbs created from Vigour's Hero Abilities and Talents reduce all damage taken by the affected target by 20% while active. (Intellect scaling)\n\nVigour inscribes a rune of protection onto an ally, causing light to be woven around them into a barrier of divine energy. The barrier stops all forms of attack, whether forged by steel or conjured by magic.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "cooldown": "10.0s Recharge"
+        },
+        "Purify": {},
+        "Radiant Ascension": {},
+        "Radiant Barrier": {},
+        "Radiant Blast": {
+          "id": 109,
+          "tooltip": "Within a cone in front of you, allies are healed for 3,240 - 3,960 and enemies take 1,758 - 2,149 magic damage.\n\nWhen Radiant Blast deals damage to any number of enemies, it generates 30% of a Radiant Rune.\n\nVigour expels an explosive flash of divine light from his outstretched hand, healing allies in its path, while searing enemies with its blinding brilliance.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "10.0s Cooldown",
+          "resource_cost": "47 Mana"
+        },
+        "Radiant Bolt": {},
+        "Radiant Burst": {},
+        "Remove Magic": {
+          "id": 997,
+          "tooltip": "Remove all Harmful Magic Effects from target ally.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "6.0s Cooldown",
+          "resource_cost": "82 Mana"
+        },
+        "Rune of Renewal": {
+          "id": 999,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "Self"
+        },
+        "Runic Mend": {},
+        "Runic Proliferation": {
+          "id": 1001,
+          "tooltip": "Instantly generate 3 Radiant Runes. For the next 8 seconds, any Rune Abilities you cast are empowered, increasing their effectiveness by 20%.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown",
+          "resource_cost": "96 Mana"
+        },
+        "Sacred Ward": {},
+        "Soulbrand": {
+          "id": 994,
+          "tooltip": "1 Radiant Runes\n\nApply a searing rune to target enemy, dealing 1,817 - 2,220 magic damage every 3 seconds for 24 seconds.\n\nWhen Soulbrand is applied to an enemy that already has the effect applied it triggers Soulbrand: Remnant, instantly dealing an additional 5,451 - 6,662 to them.\n\nSoulbrand generates 30% of a Radiant Rune over its duration.\n\nVigour inscribes a searing rune onto the soul of his enemy, infusing it with radiant energy. The rune pulses painfully, steadily draining their life force while fueling Vigour’s power.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range"
+        },
+        "Throw Book": {
+          "id": 993,
+          "tooltip": "Educate a target, Stunning them for 2 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "30.0s Cooldown"
+        }
+      },
+      "talents": [
+        {
+          "id": 66,
+          "description": "Each time you generate a Radiant Rune, a free Greater Heal of 20% efficiency is cast on a nearby ally, preferring the player with lowest health.\n\nMaster of Triage does not trigger Rune of Renewal healing.",
+          "column": 0,
+          "name": "Master of Triage",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 393,
+          "description": "Your Circle of Light creates a persistant area on the ground, causing all players standing in it to take 5% reduced damage.After 5 seconds, the area erupts in light, as a second Circle of Light of 50% power heals players in the area.",
+          "column": 1,
+          "name": "Ceremony of Light",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 178,
+          "description": "Each time you cast Dawnflare, Soulbrand or Radiant Blast you have a 10% chance to grant you Epiphany for 15 seconds.\n\nEPIPHANY\nYour next Dawnbreaker Orb has no cost and does not trigger its cooldown.",
+          "column": 2,
+          "name": "Epiphany",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 59,
+          "description": "Your Greater Heal has 0.5 seconds reduced cast time and 20% increased Critical Strike chance.",
+          "column": 0,
+          "name": "Alacritous Healing",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 62,
+          "description": "When an enemy dies while Soulbrand is active on them you instantly gain 50% of the Radiant Rune power it would have generated in the time that was remaining and trigger an explosion dealing 25% of the damage that was remaining to all nearby enemies.",
+          "column": 1,
+          "name": "Ruptured Soul",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 61,
+          "description": "Your Dawnflare casts have a chance to grant you Expansive Mind, increasing your Spirit by 20% for 12 seconds and replenishing 2% max mana every 3 seconds for the duration.\n\n(1.2 PPM)",
+          "column": 2,
+          "name": "Expansive Mind",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 566,
+          "description": "Your Luminous Barrier has 2 charges and gains cooldown acceleration equal to your Haste.",
+          "column": 0,
+          "name": "Sacred Barrier",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 564,
+          "description": "Your active Luminous Barriers absorb values are replenished for 100% of your Dawnflare damage and 40% of your Radiant Blast damage.",
+          "column": 1,
+          "name": "Preserved Illumination",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 179,
+          "description": "When your Dawnbreaker Orb heals a player, 100% of that healing is also applied as an absorb shield on that player for 5 seconds.",
+          "column": 2,
+          "name": "Meticulous Runesmith",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 182,
+          "description": "When you cast Lightshaper's Ward on an ally, it is also applied to you.",
+          "column": 0,
+          "name": "Bracing Light",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 64,
+          "description": "You take 10% less magic damage.",
+          "column": 1,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 180,
+          "description": "You take 10% less Area of effect damage.",
+          "column": 2,
+          "name": "Spirited Fortitude",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 56,
+          "description": "Your Radiant Blast adds 3 seconds to the duration of all your active Rune of Renewal, Soulbrand, and Luminous Barrier effects.\n\nRune of Renewal's healing, Luminous Barrier's absorb, and Soulbrand's damage is increased by 25%.",
+          "column": 0,
+          "name": "Radiant Soul",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 181,
+          "description": "Your Levitate ability grants you Avatar of Light for 4 seconds.",
+          "column": 1,
+          "name": "Ascending Avatar",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 68,
+          "description": "Your Soulbrand, Rune of Renewal & Luminous Barrier abilities can now be Overcharged, causing the ability to be cast on up to 4 applicable targets at once at 60% power.\n\nRequires and costs 2 Radiant Runes\n\nOvercharged Abilities\nHold down the relevant ability button until a cast bar is displayed. Once the cast has completed, the overcharged version of the ability will trigger.",
+          "column": 2,
+          "name": "Grand Design",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 57,
+          "description": "Your Dawnbreaker Orb's Critical Strike chance is increased by 25%.",
+          "column": 0,
+          "name": "Dawnbreaker's Legacy",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 71,
+          "description": "Your Soulbrand, Rune of Renewal & Luminous Barrier have 25% increased duration.",
+          "column": 1,
+          "name": "Runic Revelations",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 65,
+          "description": "Your Dawnflare and Radiant Blast abilities have a 15% chance to grant you Beacon in the Dark, causing your next Radiant Blast to have an additional 50% Critical Strike chance.\n\nUpon gaining Beacon in the Dark the cooldown of Radiant Blast is instantly reset.",
+          "column": 2,
+          "name": "Beacon in the Dark",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    },
+    "xavian": {
+      "hero_name": "Xavian",
+      "id": 25,
+      "role": "tank",
+      "description": "The fall of Azamir is a legend; a tale of hubris for defying the gods and meddling with power they shouldn’t control. Those that escaped the gods’ wrath made new homes throughout the lands, and began to build new lives, to forget. As a child, the prince was smuggled to safety and raised in foreign lands, seeing injustice and cruelty firsthand. Now a king without a kingdom, Xavian joins the Fellowship helping those he can, wielding the Light of Azamir to keep the dream of their ideals alive, to best represent what his people believed in. While some look at his family sigil in jest, he wears it with pride knowing his people will endure.",
+      "resources": {},
+      "abilities": {
+        "Attack": {
+          "id": 1854,
+          "tooltip": "",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "minimal_effect": true
+        },
+        "Aura of Solace": {
+          "id": 1917,
+          "tooltip": "Burns all enemies within a large radius for 342 - 418 magical damage every 1.5 seconds while active and increases your Parry chance by +8%\n\nAura of Solace causes 10% of all damage taken by nearby allies to be redirected to you.\n\nCan be used during global cooldown\n\nCosts 10 Mana every 1.5 seconds while active.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "3.0s Cooldown",
+          "resource_cost": "10 Mana"
+        },
+        "Blinding Slash": {
+          "id": 1858,
+          "tooltip": "Your sword is infused with the light of sun power as you slash at target enemy, dealing 1,269 - 1,551 physical damage to them and other enemies near it.\n\nBLIND\nYou apply 1 stack of Blind to enemies hit by Blinding Slash for up to 8 seconds, causing their auto attacks to have an additional +20% chance to be Parried by you. Each time you Parry an enemy, 1 stack of Blind is consumed on that enemy.\n\nSWIFT REPRIEVAL\nBlinding Slash has a 15% chance to grant you 1 stack of Swift Reprieval, causing Brilliant Flare to turn into Brilliant Flash.",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "6.0s Cooldown"
+        },
+        "Brilliant Flare": {
+          "id": 1860,
+          "tooltip": "Heal target ally for 12,510 - 15,290 health.\n\nBRILLIANT FLASH\nWhen you have a charge of Swift Reprieval or Omega Reprieval your Brilliant Flare turns into Brilliant Flash.",
+          "cast_time": "1.5s Cast",
+          "range": "30yd range",
+          "resource_cost": "132 Mana"
+        },
+        "Brilliant Flash": {
+          "id": 1855,
+          "tooltip": "Instantly heal target ally for 12,510 - 15,290 health or deal 2,511 - 3,069 damage to target enemy.\n\nWhen you target an enemy with Brilliant Flash, you also heal yourself for 12,510 - 15,290 health.\n\nIn all situations, Brilliant Flash heals you for 20% more than others.",
+          "cast_time": "Instant",
+          "range": "30yd range"
+        },
+        "Decree of the Sun": {
+          "id": 1853,
+          "tooltip": "Envelope yourself in solar power, making you Immune to all damage for 3 seconds, ending with an explosion of light that deals 5,787 - 7,073 magical damage to nearby enemies.\n\nOnce the immunity fades, you take 50% reduced damage for another 5 seconds.\n\nDuring Decree of the Sun you radiate solar magic in the area, healing nearby players for 2,556 - 3,124 every second.\n\nCan be used during global cooldown\n\nSPIRIT ABILITY\nWhen you activate your Spirit ability you gain Spirit of Heroism, granting +30% Haste and +600% Mana Recovery for 20 seconds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "resource_cost": "100 Spirit"
+        },
+        "Guardian Flare": {},
+        "Interrupt": {
+          "id": 1844,
+          "tooltip": "Interrupt the target's spellcasting and prevent it from casting for 4 seconds.\n\nMust interrupt a spell, or it will have no effect.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "5yd range",
+          "cooldown": "12.0s Cooldown"
+        },
+        "Lightwave": {},
+        "Omega Reprieval": {
+          "id": 1861,
+          "tooltip": "ly gain 2 stacks of Omega Reprieval, causing your Brilliant Flare to turn into Brilliant Flash with added enhancements when used to consume the 2 stacks.\n\nCan be used during global cooldown\n\nBrilliant Flash: Enhanced\nYour Brilliant Flash has 50% increased power on your Main Target and generates 12% maximum Mana for you.\n\nWhen cast on a friendly target, Brilliant Flash is also casted on all party members within a large range of that ally.\n\nWhen cast on an enemy, Brilliant Flash is also casted on all enemies within a large range of that enemy.\n\nBrilliant Flash consumes 1 stack of Omega Reprieval.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Omnistrike": {
+          "id": 1863,
+          "tooltip": "Swing your sword in a large arc around you, dealing 2,538 - 3,102 physical damage to all enemies around you.\n\nGenerates 4 Spirit Points.\n\nSWIFT REPRIEVAL\nOmnistrike has a 30% chance to grant you 1 stack of Swift Reprieval, causing Brilliant Flare to turn into Brilliant Flash.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "18.0s Cooldown",
+          "resource_generation": [
+            {
+              "amount": 4,
+              "resource": "spirit_points",
+              "trigger": "on_cast"
+            }
+          ]
+        },
+        "Radiant Slam": {},
+        "Ruptured Dawn": {
+          "id": 1857,
+          "tooltip": "Rupture the ground in front of you, dealing 702 - 858 magical damage to all enemies in a cone in front of you, Stunning them for 2 seconds and Pulling them to you.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Cooldown"
+        },
+        "Shield of Dawn": {},
+        "Shining Halo": {
+          "id": 1859,
+          "tooltip": "Sunlight envelopes the ground at your feet, burning enemies within its area for 288 - 352 magical damage every 1.5 seconds over 12 seconds.\n\nYou take 20% reduced damage while standing in your Shining Halo.\n\nCan be used during global cooldown\n\nBRILLIANCE\nWhile Shining Halo is active, each Brilliant Flash you cast extends the duration of it by 2 seconds.",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "30.0s Cooldown",
+          "resource_cost": "218 Mana"
+        },
+        "Sky Crash": {
+          "id": 1841,
+          "tooltip": "Instantly ascend to the skies in a beam of light and crash down at the targeted location, dealing 558 - 682 magical damage to enemies in the area.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "Self",
+          "cooldown": "60.0s Recharge",
+          "charges": 2
+        },
+        "Solar Blades": {
+          "id": 1862,
+          "tooltip": "Conjure blades of pure sunlight to fall from above upon your target, dealing 1,674 - 2,046 magical damage to it and other enemies within a 700 radius.\n\nThe main target takes 100% more damage from Solar Blades.\n\nCan be used during global cooldown\n\nSWIFT REPRIEVAL\nSolar Blades has a 100% chance to grant you 1 stack of Swift Reprieval, causing Brilliant Flare to turn into Brilliant Flash.",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "9.0s Cooldown",
+          "resource_cost": "55 Mana"
+        },
+        "Solar Guard": {},
+        "Solar Shield": {
+          "id": 1848,
+          "tooltip": "Instantly shield the target, absorbing up to 38,330 physical damage. The shield lasts for up to 8 seconds.\n\nWhile Solar Shield is active, the target takes 20% reduced damage.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "30yd range",
+          "cooldown": "15.0s Cooldown",
+          "resource_cost": "182 Mana"
+        },
+        "Sun Strike": {
+          "id": 1845,
+          "tooltip": "Strike your target, dealing 1,440 - 1,760 physical damage to it as well as striking enemies near your target with 30% of the power.\n\nSun Strike applies Sunstruck to your main target for 20 seconds, stacking up to 10 times.\n\nSUNSTRUCK\nyour next Omnistrike consumes all stacks of Sunstruck on all targets hit, replenishing 100 Mana plus an additional 50 Mana for each stack beyond the first that is consumed.\n\nSWIFT REPRIEVAL\nSun Strike has a 15% chance to grant you 1 stack of Swift Reprieval, causing Brilliant Flare to turn into Brilliant Flash.",
+          "cast_time": "Instant",
+          "range": "5yd range"
+        },
+        "Sunwall": {},
+        "Taunt": {
+          "id": 1843,
+          "tooltip": "Taunt the target, forcing it to attack you for 6 seconds.\n\nCan be used during global cooldown",
+          "cast_time": "Instant",
+          "range": "40yd range",
+          "cooldown": "8.0s Cooldown"
+        }
+      },
+      "talents": [
+        {
+          "id": 607,
+          "description": "Your Brilliant Flash applies Sun's Touch to the target, causing an additional 40% of the damage or 40% of the healing to be dealt over 12 seconds.\n\nAdditional Brilliant Flash damage or healing is accumulated into any already existing Sun's Touch on the target.",
+          "column": 0,
+          "name": "Sun's Touch",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 571,
+          "description": "Your Shining Halo deals 25% increased damage and its duration is increased by 6 seconds.",
+          "column": 1,
+          "name": "Grand Halo",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 570,
+          "description": "The main target of Solar Blades is afflicted by Sunburn, dealing 100% of Solar Blade's damage over 9 seconds.\n\nSunburn causes the enemy to deal 10% reduced damage to you for the duration.",
+          "column": 2,
+          "name": "Solar Burn",
+          "points_required": 2,
+          "row": 0
+        },
+        {
+          "id": 572,
+          "description": "Your Sky Crash increases your movement speed by 20% and your Armor by 40% for 8 seconds.",
+          "column": 0,
+          "name": "Tempered Descent",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 568,
+          "description": "Your Omnistrike and Solar Blades abilities grant you 1 stack of Light's Oath for 30 seconds, stacking up to 8 times.\n\nLight's Oath\nWhen you have 8 stacks of Light's Oath, your next Shining Halo deals +100% increased damage.",
+          "column": 1,
+          "name": "Light's Oath",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 573,
+          "description": "Your Omnistrike has a 50% chance to reset the cooldown of your Solar Blades ability.",
+          "column": 2,
+          "name": "Rising Sun",
+          "points_required": 1,
+          "row": 1
+        },
+        {
+          "id": 569,
+          "description": "Enemies standing in Shining Halo have 20% reduced Attack Speed and 35% reduced movement speed.",
+          "column": 0,
+          "name": "Imposing Presence",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 575,
+          "description": "Your Omega Reprieval cooldown is reduced by 3 seconds each time you cast Brilliant Flash.",
+          "column": 1,
+          "name": "Celestial Favor",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 581,
+          "description": "Your Sun Strike critical strikes apply 2 stacks of Sunstruck to the target.\n\nYour Omnistrike deals 5% more damage to all enemies for every stack of Sunstruck it consumes.",
+          "column": 2,
+          "name": "Gleaming Strikes",
+          "points_required": 2,
+          "row": 2
+        },
+        {
+          "id": 583,
+          "description": "Your Brilliant Flare and Brilliant Flash has a 15% chance to grant you Sun's Verdict for 12 seconds.\n\nSun's Verdict\nYour next Sun Strike resets the cooldown of your Blinding Slash ability and causes your target and all enemies near it to be hit by Sun Beams from above, dealing 168% Strength magic damage to each of them.",
+          "column": 0,
+          "name": "Sun's Verdict",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 584,
+          "description": "You take 10% reduced magic damage.",
+          "column": 1,
+          "name": "Magic Ward",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 567,
+          "description": "Each time you successfully Parry an attack you are granted 1 stack of Solar Vanguard for 30 seconds.\n\nSolar Vanguard increases the power of your next Solar Shield by 1% per stack. Stacks up to 30 times.\n\nSolar Shield consumes all stacks of Solar Vanguard.",
+          "column": 2,
+          "name": "Hallowed Shield",
+          "points_required": 1,
+          "row": 3
+        },
+        {
+          "id": 580,
+          "description": "Each time you Parry an attack you automatically counter-attack that enemy for 137% Strength physical damage and gain 0.5% Mana.\n\nEach succesful Parry also grants you the Vanguard of Vengeance buff for 20 seconds, stacking up to 20 times - increasing your Spirit by +0.5% per stack.\n\nYour Parry chance is increased by +10%.",
+          "column": 0,
+          "name": "Vanguard of Vengeance",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 604,
+          "description": "Your Solar Shield gains additional benefits from your secondary stats.\n\nCritical Strike Chance\nWhen you activate Solar Shield you deal damage to all nearby enemies equal to 1% of the maximum absorb value for every 2% Critical Strike chance you have.\n\nHaste\nWhile Solar Shield is active on anyone, your Cooldown Recovery is increased by 1% for every 2% Haste you have.\n\nExpertise\nWhile Solar Shield is active, the target's Armor is increased by an amount equal to your Expertise %.\n\nSpirit\nYour Solar Shield ability's cooldown is reduced by 3 seconds each time you trigger a Spirit Refund.",
+          "column": 1,
+          "name": "Invictus",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 578,
+          "description": "Your Brilliant Flash deals 60% more damage.\n\nEach time you use an Offensive Ability, you have a 6% chance to instantly reset the cooldown of Omnistrike and causes your next Omnistrike within 12 seconds to grant you 1 stack of Omega Reprieval.",
+          "column": 2,
+          "name": "Golden Hour",
+          "points_required": 3,
+          "row": 4
+        },
+        {
+          "id": 608,
+          "description": "While your Shining Halo is active, your Skycrash replaces it at the destination and extends its duration by 6 seconds.",
+          "column": 0,
+          "name": "Zenith Technique",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 574,
+          "description": "Your Shining Halo heals one ally standing in its radius for 40% of the total damage it dealt each tick. The healing prefers the ally with lowest health that is standing in your Shining Halo.",
+          "column": 1,
+          "name": "Healing Halo",
+          "points_required": 1,
+          "row": 5
+        },
+        {
+          "id": 576,
+          "description": "While at 40% health or below, you take 20% reduced damage.",
+          "column": 2,
+          "name": "Shifting Spectrum",
+          "points_required": 1,
+          "row": 5
+        }
+      ]
+    }
+  },
+  "relics": [],
+  "weapons": []
+}
