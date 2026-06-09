@@ -627,7 +627,7 @@ SCHEMAS: Dict[str, EventSchema] = {
                     FieldDefinition("success", int),
                     FieldDefinition("score", int),
                     FieldDefinition("duration_seconds", float),
-                    FieldDefinition("deaths", int),
+                    FieldDefinition("timed_completion_flag", int),
                     FieldDefinition("unknown_flag", int),
                 ],
             ),

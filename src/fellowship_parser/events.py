@@ -315,7 +315,8 @@ class DungeonEndEvent(DungeonEvent):
     success: Optional[int] = None
     score: Optional[int] = None
     duration_seconds: Optional[float] = None
-    deaths: Optional[int] = None
+    timed_completion_flag: Optional[int] = None
+    unknown_flag: Optional[int] = None
 
 
 @dataclass(slots=True, frozen=True)

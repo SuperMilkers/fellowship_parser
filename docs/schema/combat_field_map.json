@@ -892,7 +892,12 @@
       "9": {
         "field_count": 9,
         "map": {
-          "list_blob": 3
+          "list_blob": 3,
+          "success": 4,
+          "score": 5,
+          "duration_seconds": 6,
+          "timed_completion_flag": 7,
+          "unknown_flag": 8
         },
         "kinds": {
           "0": "quoted_string",
@@ -906,7 +911,12 @@
           "8": "int"
         },
         "validations": [
-          "list_blob -> idx 3 (kind_top=listlike)"
+          "list_blob -> idx 3 (kind_top=listlike)",
+          "success -> idx 4 (kind_top=int)",
+          "score -> idx 5 (kind_top=int)",
+          "duration_seconds -> idx 6 (kind_top=float)",
+          "timed_completion_flag -> idx 7 (kind_top=int)",
+          "unknown_flag -> idx 8 (kind_top=int)"
         ],
         "notes": []
       }
@@ -946,7 +956,10 @@
           "ability_name": 5,
           "list_blob": 15,
           "coord_x": 12,
-          "coord_y": 13
+          "coord_y": 13,
+          "source_ability_id": 16,
+          "source_ability_name": 17,
+          "unknown_flag": 18
         },
         "kinds": {
           "0": "guid",
@@ -978,9 +991,14 @@
           "ability_name -> idx 5 (kind_top=quoted_string)",
           "list_blob -> idx 15 (kind_top=listlike)",
           "coord_x -> idx 12 (kind_top=float)",
-          "coord_y -> idx 13 (kind_top=float)"
+          "coord_y -> idx 13 (kind_top=float)",
+          "source_ability_id -> idx 16 (kind_top=int)",
+          "source_ability_name -> idx 17 (kind_top=quoted_string)",
+          "unknown_flag -> idx 18 (kind_top=int)"
         ],
-        "notes": []
+        "notes": [
+          "Fields at idx 16/17 are the refresh trigger ability ID/name; they are not secondary effect metadata."
+        ]
       }
     }
   },
@@ -997,7 +1015,10 @@
           "ability_name": 5,
           "list_blob": 15,
           "coord_x": 12,
-          "coord_y": 13
+          "coord_y": 13,
+          "source_ability_id": 16,
+          "source_ability_name": 17,
+          "unknown_flag": 18
         },
         "kinds": {
           "0": "guid",
@@ -1031,9 +1052,14 @@
           "ability_name -> idx 5 (kind_top=quoted_string)",
           "list_blob -> idx 15 (kind_top=listlike)",
           "coord_x -> idx 12 (kind_top=float)",
-          "coord_y -> idx 13 (kind_top=float)"
+          "coord_y -> idx 13 (kind_top=float)",
+          "source_ability_id -> idx 16 (kind_top=int)",
+          "source_ability_name -> idx 17 (kind_top=emptyish)",
+          "unknown_flag -> idx 18 (kind_top=int)"
         ],
-        "notes": []
+        "notes": [
+          "Idx 19/20 identify the actor responsible for the refresh as a strong hypothesis."
+        ]
       }
     }
   },
@@ -1050,7 +1076,10 @@
           "ability_name": 5,
           "list_blob": 15,
           "coord_x": 12,
-          "coord_y": 13
+          "coord_y": 13,
+          "source_ability_id": 16,
+          "source_ability_name": 17,
+          "unknown_flag": 18
         },
         "kinds": {
           "0": "guid",
@@ -1082,9 +1111,14 @@
           "ability_name -> idx 5 (kind_top=quoted_string)",
           "list_blob -> idx 15 (kind_top=listlike)",
           "coord_x -> idx 12 (kind_top=float)",
-          "coord_y -> idx 13 (kind_top=float)"
+          "coord_y -> idx 13 (kind_top=float)",
+          "source_ability_id -> idx 16 (kind_top=int)",
+          "source_ability_name -> idx 17 (kind_top=quoted_string)",
+          "unknown_flag -> idx 18 (kind_top=int)"
         ],
-        "notes": []
+        "notes": [
+          "Fields at idx 16/17 are the refresh trigger ability ID/name; they are not secondary effect metadata."
+        ]
       }
     }
   },

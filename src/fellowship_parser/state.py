@@ -183,7 +183,7 @@ class CombatStateEngine:
 
         dungeon.zone_id = event.zone_id
         dungeon.difficulty = event.difficulty
-        dungeon.modifiers = event.modifiers
+        dungeon.dungeon_modifiers = getattr(event, "dungeon_modifiers", None)
 
         if self.current_zone_id is not None:
             dungeon.zone_id = dungeon.zone_id or self.current_zone_id
@@ -209,10 +209,6 @@ class CombatStateEngine:
         self.current_dungeon.completed = bool(event.success)
 
         self.current_dungeon.score = event.score
-        self.current_dungeon.total_deaths = (
-            event.deaths or
-            self.current_dungeon.total_deaths
-        )
 
         self.current_dungeon = None
 

@@ -7,10 +7,10 @@ The scripts reuse the repository's `FellowshipLogParser` and related helpers to 
 ## Principles
 
 - Each script targets a specific combat-log hypothesis or serialization structure.
-- Scripts should produce reproducible evidence from real packet data.
-- Findings should remain conservative until validated across multiple logs and heroes.
-- Validation notes should be written into `docs/research/*.md` and promoted into canonical schema mappings only after repeated confirmation.
-- Scripts should support arbitrary combat logs through command-line arguments.
+- Scripts produce reproducible evidence from real packet data.
+- Findings remain conservative until validated across multiple logs and heroes.
+- Validation notes are written into `docs/research/*.md` and promoted into canonical schema mappings only after repeated confirmation.
+- Scripts support arbitrary combat logs through command-line arguments.
 
 ## Current research areas
 
@@ -55,18 +55,11 @@ The scripts reuse the repository's `FellowshipLogParser` and related helpers to 
 - `analyze_equipment.py`
   - Extracts and compares equipment tuple structures, rarity bands, upgrade states, and modifier templates.
 
-## Workflow
-
-1. Run scripts against representative logs in `sample_logs/combatlog.txt` or external captures.
-2. Extract concrete packet windows with nearby context for validation.
-3. Compare findings across multiple heroes, encounters, and progression states.
-4. Record findings in `docs/research/*.md`.
-5. Promote stable mappings into canonical schema documentation after repeated confirmation.
-
 ## Current confirmed findings
 
 - Type 4 resources behave like Spirit/ultimate telemetry and commonly normalize to 100.
 - Type 3 resources behave like toughness/shield-style defensive telemetry on multiple heroes.
+- Resource IDs are not globally semantic across heroes; current validation supports hero-specific mappings, including Aeona-linked type 7 Stagger telemetry.
 - `COMBATANT_INFO` contains:
   - talent id arrays
   - gem power totals

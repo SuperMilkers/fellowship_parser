@@ -16,7 +16,31 @@
         "effect attribution",
         "resource state snapshots"
       ],
-      "confidence": "confirmed"
+      "confidence": "confirmed",
+      "notes": [
+        "Effect packets distinguish the effect applier from the effect recipient; the trailing source_ability_id/source_ability_name fields capture the refresh trigger ability, not secondary effect metadata."
+      ]
+    },
+    "dungeon_end": {
+      "description": "Validated dungeon completion packet with explicit score and completion duration fields.",
+      "authoritative_schema": "combat_field_map.json",
+      "role": "Dungeon completion summary",
+      "fields": [
+        "dungeon_name",
+        "zone_id",
+        "difficulty",
+        "dungeon_modifiers",
+        "success",
+        "score",
+        "duration_seconds",
+        "timed_completion_flag",
+        "unknown_flag"
+      ],
+      "confidence": "confirmed",
+      "notes": [
+        "Duration is recorded in seconds.",
+        "Score is a first-class dungeon field and is preserved in canonical summaries."
+      ]
     },
     "modifier_snapshot": {
       "description":"Reusable (modifier_type, current_value, max_value) tuple",

@@ -14,10 +14,6 @@ Observations & uses
 - Lineage identifiers aid DOT/HOT attribution and linking modifier-type spends to triggering actions.
 - Useful for rebuilding causality graphs: which cast produced which DOT tick and which spender consumed a meter.
 
-How to validate
-- Track contiguous packets sharing identical root_lineage_id across time and examine their temporal relationships.
-- Use high-cardinality per-application ids together with idx14/15 to reconstruct chains.
-
 References
 - See `docs/schema/canonical_combat_schema.json` for field references.
 - Deeper original notes available in `docs/combat_schema.min.json`.
